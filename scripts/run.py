@@ -4,7 +4,8 @@
     python3 scripts/run.py am|pm
 
 am: build the next unbuilt history date (keeps a ~5-day buffer), then the morning news.
-pm: the afternoon news, which replaces the morning's.
+pm: about 5 more history headlines for today from events it hasn't used (they swap in
+    for some of the morning's), then the afternoon news, which replaces the morning's.
 Both then render out/nytl.json and push it to the TV. Each part carries on if an
 earlier one fails, so a bad news pull still leaves history on the tape.
 """
@@ -67,8 +68,11 @@ def main(run: str) -> None:
         mmdd = next_unbuilt(date.today())
         if mmdd:
             ok &= step(f"history {mmdd}", build.main, [mmdd])
+    else:
+        mmdd = date.today().strftime("%m-%d")
+        ok &= step(f"history {mmdd} afternoon batch", build.add_batch, mmdd)
     ok &= step(f"news {run}", news.main, run)
-    ok &= step("render", render.main)
+    ok &= step("render", render.main, run)
     ok &= step("push to the TV", push)
     sys.exit(0 if ok else 1)
 

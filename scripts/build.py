@@ -9,6 +9,9 @@ Dates are built one after another. Before each, events whose linked articles
 include a subject already used on another date are dropped, so the same story
 (the Soviet supersonic airliner's first flight and its crash) doesn't show up twice.
 A date that fails is reported and skipped; the rest carry on.
+
+The 1 PM run also calls add_batch() for today's date: a few more headlines from
+events the date hasn't used, appended to its file (see render.py for the swap).
 """
 
 from __future__ import annotations
@@ -19,10 +22,12 @@ import sys
 import time
 from datetime import date
 
-from core import HISTORY, MODEL, check, fetch, page, settle, write
+from core import HISTORY, MODEL, PER_DATE, check, fetch, page, settle, write
+
+AFTERNOON = 5   # history headlines the 1 PM run writes and swaps in
 
 
-def used_subjects(skip: str) -> set[str]:
+def used_subjects(skip: str | None) -> set[str]:
     """Main articles of headlines already built for every date except `skip`."""
     used = set()
     for path in HISTORY.glob("*.json"):
@@ -31,12 +36,10 @@ def used_subjects(skip: str) -> set[str]:
     return used
 
 
-def build(mmdd: str) -> dict:
-    events = fetch(mmdd)
-    used = used_subjects(mmdd)
-    fresh = [e for e in events if not any(p["title"] in used for p in e["pages"])]
-    written = write(mmdd, fresh)
-    by_id = {e["id"]: e for e in fresh}
+def headlines_for(mmdd: str, events: list[dict], count: int) -> list[dict]:
+    """Write about `count` headlines from these events, check them, and keep or correct each."""
+    written = write(mmdd, events, count)
+    by_id = {e["id"]: e for e in events}
     checks = check([{"event": h["event"], "headline": h["headline"], "source": by_id[h["event"]]["text"],
                      "article": page(by_id[h["event"]], h["article"])["extract"]} for h in written])
     headlines = []
@@ -54,8 +57,40 @@ def build(mmdd: str) -> dict:
             "note": h["note"],
             "check": note,
         })
+    return headlines
+
+
+def build(mmdd: str) -> dict:
+    events = fetch(mmdd)
+    used = used_subjects(mmdd)
+    fresh = [e for e in events if not any(p["title"] in used for p in e["pages"])]
     return {"date": mmdd, "built": date.today().isoformat(), "model": MODEL,
-            "events": len(events), "dropped_as_repeats": len(events) - len(fresh), "headlines": headlines}
+            "events": len(events), "dropped_as_repeats": len(events) - len(fresh),
+            "headlines": headlines_for(mmdd, fresh, PER_DATE)}
+
+
+def add_batch(mmdd: str, count: int = AFTERNOON) -> None:
+    """The 1 PM run: write `count` more headlines for this date from events it hasn't used yet,
+    stamped "added": today, and append them to its file. The afternoon tape swaps them in
+    (render.py), and in later years they join the date's pool. Runs once a day per date."""
+    out = HISTORY / f"{mmdd}.json"
+    data = json.loads(out.read_text())
+    today = date.today().isoformat()
+    if any(h.get("added") == today for h in data["headlines"]):
+        print(f"{mmdd}: afternoon batch already added today", file=sys.stderr)
+        return
+    started = time.monotonic()
+    shown = {h["event"] for h in data["headlines"]}
+    used = used_subjects(None)   # every date's subjects, this one's included
+    fresh = [e for e in fetch(mmdd) if e["text"] not in shown and not any(p["title"] in used for p in e["pages"])]
+    new = headlines_for(mmdd, fresh, count)
+    for h in new:
+        h["added"] = today
+    data["headlines"] += new
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    fixed = sum(h["check"] != "ok" for h in new)
+    print(f"{mmdd}: afternoon batch, {len(new)} headlines from {len(fresh)} unused events, {fixed} corrected, "
+          f"{time.monotonic() - started:.0f}s", file=sys.stderr)
 
 
 def all_dates(month: str | None = None) -> list[str]:

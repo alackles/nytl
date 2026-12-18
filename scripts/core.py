@@ -107,11 +107,11 @@ def style_and_examples() -> tuple[str, str]:
     return (ROOT / "docs/STYLE.md").read_text(), examples
 
 
-def write(mmdd: str, events: list[dict]) -> list[dict]:
+def write(mmdd: str, events: list[dict], count: int = PER_DATE) -> list[dict]:
     style, examples = style_and_examples()
     listing = [{"id": e["id"], "year": e["year"], "text": e["text"], "articles": [p["title"] for p in e["pages"]]}
                for e in events]
-    prompt = (f"Date: {mmdd}. Pick about {PER_DATE} events the household would enjoy and write one headline for each. "
+    prompt = (f"Date: {mmdd}. Pick about {count} events the household would enjoy and write one headline for each. "
               f"Spread them across eras and difficulties. For each, name the linked article that is about the event itself.\n\n"
               + json.dumps(listing, ensure_ascii=False, indent=1))
     ids = {e["id"] for e in events}
