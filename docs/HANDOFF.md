@@ -7,6 +7,8 @@
 - Concept, decisions and voice are settled for now: `docs/DECISIONS.md`, `docs/STYLE.md`, `samples/examples.md` (Acacia's 30 round-1 headlines, word for word).
 - `scripts/trial.py` is a blind trial: it fetches Wikipedia's "on this day" for given dates (cached in `data/`), the writer (`claude -p`, opus, no tools) picks about 10 events per date and writes headlines, a second call checks each against its source, and it prints a sheet with the headlines first and the answer key below.
 - **Trial 1** (`samples/trial-1.md`, dates 05-23, 11-17, 12-26): 32 headlines, about 2 minutes. **Graded:** Acacia called it "REALLY good" with no need for micro adjustments; three famous names should have been roles (round 2 in `samples/examples.md`, rule in STYLE.md).
+- **The tape is live on the TV** (2026-12-17): a thin paper tape runs out of a little ticker machine (bell jar on a wall shelf, lower right) across the wall under the sill, a letter at a time, only on the screensaver. Acacia's picks: thin, letter at a time, the machine. Code: `~/apps/tv/home-screen/web/tape.js` (the source of truth now; the hub mockup at `www/mockups/nytl-tape/` is a frozen earlier copy with its own timer). It moves on the scene's own frames: idle CPU ~52% of a core, up from ~47%.
+- The name rule for people is settled (STYLE.md, DECISIONS.md): replace a person with their role unless the headline is about them as themselves.
 
 ## Known issues from trial 1 (Claude's own read, before grading)
 
