@@ -17,9 +17,10 @@
 ## Next
 
 1. ~~Grade trial 1~~ done.
-2. ~~Ticker mockup~~ **built 2026-12-17**, waiting on Acacia and Katie: `https://hub.taile6d572.ts.net/mockups/nytl-tape/?view=idle` (files in `~/apps/www/mockups/nytl-tape/`, tracked in the hub repo). A copy of Windowsill's `web/` plus `tape.js` (5×7 teletype face drawn in code, paper fibers baked into the strip, room tint by `multiply`), `headlines.json` (trial 1 with corrections), a few marked lines in `ui.js`, `index.html`, `style.css`. URL knobs: `size=1|2`, `motion=smooth|type`, `date=`, `speed=`, `fps=`, `tapey=`, `offset=`. Default: thin (size 1), smooth 1 px at 24 fps.
-   - Open for them: thin or big type; smooth or letter-at-a-time; edge to edge, or coming out of something (a ticker machine on the sill?).
-   - CPU note for the TV: smooth motion runs at 24 fps, twice the scene's 12; the screensaver measured ~50% of a core before. Letter-at-a-time is ~6 updates/s and cheaper. Measure on the TV before choosing, and share the scene's timer rather than a second one.
+2. ~~Ticker mockup~~ **mockup 2 built 2026-12-17**: `https://hub.taile6d572.ts.net/mockups/nytl-tape/?view=idle` (files in `~/apps/www/mockups/nytl-tape/`, tracked in the hub repo). A copy of Windowsill's `web/` plus `tape.js` (5×7 teletype face and the ticker machine, both drawn in code; room tint applied once per light change, not per frame), `headlines.json`, and a few lines marked "nytl mockup" in `ui.js`, `index.html`, `style.css`.
+   - Acacia's picks: thin tape, letter at a time (default 6 letters/s), and a ticker machine the tape runs out of (bell jar on a wall shelf, lower right; tape moves right to left). Waiting on her and Katie's reaction to the machine.
+   - URL knobs: `machine=0`, `cps=`, `size=2`, `motion=smooth`, `date=`, `offset=`.
+   - Porting to the TV: the tape canvas covers the wall from y 212 down and redraws only on each letter (~6/s), so it should cost little next to the scene's 12 fps. Measure on the TV anyway.
 3. Later: the pipeline (366 dates built once, an output file Windowsill reads, pushed over ADB like town's data), then today's news mixed in.
 
 ## Open questions
