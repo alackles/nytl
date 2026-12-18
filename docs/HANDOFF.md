@@ -14,14 +14,20 @@
 - The checker passed nearly everything, and its one correction (Heidi) was picky. It missed a repeat: "Soviet supersonic airliner" appears on two dates.
 - The modern-word trick hardly shows up. Headlines run longer than Acacia's.
 
-## Next
+## Next: the backend (start here in a fresh session)
 
-1. ~~Grade trial 1~~ done.
-2. ~~Ticker mockup~~ **mockup 2 built 2026-12-17**: `https://hub.taile6d572.ts.net/mockups/nytl-tape/?view=idle` (files in `~/apps/www/mockups/nytl-tape/`, tracked in the hub repo). A copy of Windowsill's `web/` plus `tape.js` (5×7 teletype face and the ticker machine, both drawn in code; room tint applied once per light change, not per frame), `headlines.json`, and a few lines marked "nytl mockup" in `ui.js`, `index.html`, `style.css`.
-   - Acacia's picks: thin tape, letter at a time (default 6 letters/s), and a ticker machine the tape runs out of (bell jar on a wall shelf, lower right; tape moves right to left). Waiting on her and Katie's reaction to the machine.
-   - URL knobs: `machine=0`, `cps=`, `size=2`, `motion=smooth`, `date=`, `offset=`.
-   - Porting to the TV: the tape canvas covers the wall from y 212 down and redraws only on each letter (~6/s), so it should cost little next to the scene's 12 fps. Measure on the TV anyway.
-3. Later: the pipeline (366 dates built once, an output file Windowsill reads, pushed over ADB like town's data), then today's news mixed in.
+The visuals are done and **live on the TV** (2026-12-17) with a demo date. What's missing is the data.
+
+**The contract with the TV** (Windowsill, `~/apps/tv/home-screen/`):
+- The page reads `web/nytl.json`: `{"MM-DD": ["headline", ...], ...}`. Plain strings in sentence case (the tape upper-cases and strips accents itself; it can print A–Z, 0–9 and `.,'"-:;!?&/()$%+#`). No years: the TV never shows the answer (Acacia). Keys starting with `_` are ignored, so `_about` is fine.
+- `web/config.json` has `"nytl": { "file": "nytl.json", "date": "12-26" }`. **Remove `"date"`** once real data exists, and the tape follows today (it checks for a new day with the clock and swaps at midnight). A date with no headlines leaves the wall bare.
+- Getting it there: `~/apps/tv/home-screen/deploy.sh --web-only` pushes all of `web/` (the app reloads the page next time it comes to the front). For a daily or one-off data push from nytl, copying into `tv/home-screen/web/nytl.json` and running that is simplest. Every push to the TV gets a line in `tv/home-screen/docs/ADB-LOG.md`. **Don't edit the `tv` repo without saying so**: home-screen is a step-by-step project (its DECISIONS.md).
+- About 10 headlines a date makes a loop of a few minutes at 6 letters a second.
+
+**Backend steps (proposed, not yet approved):**
+1. Fix trial 1's known issues: pick the event's best-matching article, not the first; give the writer the other dates' already-used subjects so it doesn't repeat (the Soviet supersonic airliner showed up twice); make the checker stricter about leaks.
+2. Build all 366 dates once (history repeats every year), store them in the repo, render `nytl.json`.
+3. Later: today's news mixed in (Wikipedia Current Events, Wisconsin Public Radio, recent deaths; the register Acacia described in DECISIONS.md), on a daily timer like `town`.
 
 ## Open questions
 
