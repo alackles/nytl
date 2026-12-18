@@ -6,14 +6,14 @@
  "dropped_as_repeats": 0,
  "headlines": [
   {
-   "headline": "Revolution's best-known pamphleteer publishes a new pamphlet",
+   "headline": "Pamphleteer writes: \"These are the times that try men's souls\"",
    "year": 1776,
    "event": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\".",
    "article": "The American Crisis",
    "url": "https://en.wikipedia.org/wiki/The_American_Crisis",
    "difficulty": "medium",
    "note": "Old wildcard. The famous line is the clue for anyone who knows it.",
-   "check": "corrected from \"Paine publishes a new pamphlet: \"These are the times that try men's souls\"\": The quote \"These are the times that try men's souls\" gives the year away (December 1776). Paine is in the story because of his role as the pamphlet's author, so his name should become a role."
+   "check": "corrected from \"Paine publishes a new pamphlet: \"These are the times that try men's souls\"\": The quote \"These are the times that try men's souls\" gives the year away (December 1776). Paine is in the story because of his role as the pamphlet's author, so his name should become a role. Then edited by Claude for Acacia's quotes rule (2026-12-17), from \"Revolution's best-known pamphleteer publishes a new pamphlet\"."
   },
   {
    "headline": "239 coal miners killed in Pennsylvania mine explosion",

@@ -1,0 +1,129 @@
+{
+ "date": "12-17",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 66,
+ "dropped_as_repeats": 2,
+ "headlines": [
+  {
+   "headline": "Rome celebrates the first Saturnalia",
+   "year": -497,
+   "event": "The first Saturnalia festival is celebrated in ancient Rome.",
+   "article": "Saturnalia",
+   "url": "https://en.wikipedia.org/wiki/Saturnalia",
+   "difficulty": "hard",
+   "note": "Wildcard. Nothing dates it, so only someone who knows the history can guess the year.",
+   "check": "ok"
+  },
+  {
+   "headline": "Physician's letter gives first account of a blood transfusion",
+   "year": 1665,
+   "event": "The first account of a blood transfusion is published, in the form of a letter from physician Richard Lower to chemist Robert Boyle, in Philosophical Transactions of the Royal Society",
+   "article": "Blood transfusion",
+   "url": "https://en.wikipedia.org/wiki/Blood_transfusion",
+   "difficulty": "hard",
+   "note": "Sounds modern and medical, but it's from the 17th century. The names are cut because they add nothing.",
+   "check": "ok"
+  },
+  {
+   "headline": "Aztec calendar stone unearthed in Mexico City's main square",
+   "year": 1790,
+   "event": "The Aztec calendar stone is discovered at  El Zócalo, Mexico City.",
+   "article": "Aztec sun stone",
+   "url": "https://en.wikipedia.org/wiki/Aztec_sun_stone",
+   "difficulty": "hard",
+   "note": "The stone is centuries older than its discovery, which pulls guesses too early.",
+   "check": "ok"
+  },
+  {
+   "headline": "Schubert's Unfinished Symphony gets its first performance",
+   "year": 1865,
+   "event": "First performance of the Unfinished Symphony by Franz Schubert.",
+   "article": "Symphony No. 8 (Schubert)",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+   "difficulty": "medium",
+   "note": "Trap: people will guess Schubert's own lifetime, but the premiere came decades after he died.",
+   "check": "ok"
+  },
+  {
+   "headline": "Pittsburgh arena with artificial ice burns down",
+   "year": 1896,
+   "event": "Pittsburgh, Pennsylvania's Schenley Park Casino, which was the first multi-purpose arena with the technology to create an artificial ice surface in North America, is destroyed in a fire.",
+   "article": "Schenley Park Casino",
+   "url": "https://en.wikipedia.org/wiki/Schenley_Park_Casino",
+   "difficulty": "hard",
+   "note": "Artificial ice sounds 20th-century, which pulls guesses too late.",
+   "check": "ok"
+  },
+  {
+   "headline": "Two brothers fly a powered airplane at Kitty Hawk",
+   "year": 1903,
+   "event": "The Wright brothers make the first controlled powered, heavier-than-air flight in the Wright Flyer at Kitty Hawk, North Carolina.",
+   "article": "Wright Flyer",
+   "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
+   "difficulty": "easy",
+   "note": "A staple of history. Kitty Hawk gives it away, on purpose.",
+   "check": "ok"
+  },
+  {
+   "headline": "Bears beat Giants 23–21 in the first NFL championship game",
+   "year": 1933,
+   "event": "The first NFL Championship Game is played at Wrigley Field in Chicago between the New York Giants and Chicago Bears. The Bears win 23–21.",
+   "article": "1933 NFL Championship Game",
+   "url": "https://en.wikipedia.org/wiki/1933_NFL_Championship_Game",
+   "difficulty": "medium",
+   "note": "Keeps the score. You have to reason out when the league started having title games.",
+   "check": "ok"
+  },
+  {
+   "headline": "Chemist finds uranium atoms can split in two",
+   "year": 1938,
+   "event": "Otto Hahn discovers the nuclear fission of the heavy element uranium, the scientific and technological basis of nuclear energy.",
+   "article": "Nuclear fission",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_fission",
+   "difficulty": "medium",
+   "note": "Avoids 'nuclear fission', which was coined after the discovery. Leaves out 'German' so it doesn't point to the 1930s.",
+   "check": "ok"
+  },
+  {
+   "headline": "Air Force closes its UFO investigation",
+   "year": 1969,
+   "event": "Project Blue Book: The United States Air Force closes its study of UFOs.",
+   "article": "Project Blue Book",
+   "url": "https://en.wikipedia.org/wiki/Project_Blue_Book",
+   "difficulty": "medium",
+   "note": "UFO talk feels like it fits any decade. The Air Force existing sets a lower bound.",
+   "check": "ok"
+  },
+  {
+   "headline": "The Simpsons premieres tonight",
+   "year": 1989,
+   "event": "The Simpsons premieres on television with the episode \"Simpsons Roasting on an Open Fire\".",
+   "article": "Simpsons Roasting on an Open Fire",
+   "url": "https://en.wikipedia.org/wiki/Simpsons_Roasting_on_an_Open_Fire",
+   "difficulty": "easy",
+   "note": "Written in the same pop-culture style as 'doctor who premieres tonight'.",
+   "check": "ok"
+  },
+  {
+   "headline": "Privately built rocket plane breaks the sound barrier",
+   "year": 2003,
+   "event": "SpaceShipOne, piloted by Brian Binnie, makes its first powered and first supersonic flight.",
+   "article": "SpaceShipOne flight 11P",
+   "url": "https://en.wikipedia.org/wiki/SpaceShipOne_flight_11P",
+   "difficulty": "medium",
+   "note": "Breaking the sound barrier feels like the 1940s, but 'privately built' points to the private spaceflight era.",
+   "check": "ok"
+  },
+  {
+   "headline": "Ship carrying 28,000 animals sinks off Lebanon, killing 44 people",
+   "year": 2009,
+   "event": "MV Danny F II sinks off the coast of Lebanon, resulting in the deaths of 44 people and over 28,000 animals.",
+   "article": "MV Danny F II",
+   "url": "https://en.wikipedia.org/wiki/MV_Danny_F_II",
+   "difficulty": "hard",
+   "note": "An odd, grim story. Keeps the striking animal count.",
+   "check": "ok"
+  }
+ ]
+}

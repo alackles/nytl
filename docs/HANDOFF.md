@@ -1,6 +1,6 @@
 # Handoff: nytl
 
-*For the next Claude session. Last updated 2026-12-17.*
+*For the next Claude session. Last updated 2026-12-17, evening.*
 
 ## State
 
@@ -16,22 +16,27 @@
 - The checker passed nearly everything, and its one correction (Heidi) was picky. It missed a repeat: "Soviet supersonic airliner" appears on two dates.
 - The modern-word trick hardly shows up. Headlines run longer than Acacia's.
 
-## Next: the backend (start here in a fresh session)
+## The backend (live 2026-12-17)
 
-The visuals are done and **live on the TV** (2026-12-17) with a demo date. What's missing is the data.
+**The twice-daily run.** User timer `nytl.timer` (unit files in `deploy/`, `systemctl --user link`ed) runs `scripts/run.py` at about **5 AM and 1 PM** (5 min random delay; `Persistent=true`, so a missed run catches up, and the hour picks the edition). Logs: `journalctl --user -u nytl`.
+- **am:** `build.py` for the earliest unbuilt date from today on (Acacia's pace: one a day keeps a ~5-day buffer; the full year fills in over a year), then the morning news.
+- **pm:** the afternoon news, which **replaces** the morning's on the tape; its writer sees the morning's headlines and may write an update to one (`updates` field).
+- Both: `render.py` → `out/nytl.json`, then push: copy into `~/apps/tv/home-screen/web/nytl.json` (gitignored in `tv`, so `deploy.sh` carries the latest) and `adb push` just that file to the TV (beside it, then `mv`). Each part carries on if an earlier one fails.
 
-**The contract with the TV** (Windowsill, `~/apps/tv/home-screen/`):
-- The page reads `web/nytl.json`: `{"MM-DD": ["headline", ...], ...}`. Plain strings in sentence case (the tape upper-cases and strips accents itself; it can print A–Z, 0–9 and `.,'"-:;!?&/()$%+#`). No years: the TV never shows the answer (Acacia). Keys starting with `_` are ignored, so `_about` is fine.
-- `web/config.json` has `"nytl": { "file": "nytl.json", "date": "12-26" }`. **Remove `"date"`** once real data exists, and the tape follows today (it checks for a new day with the clock and swaps at midnight). A date with no headlines leaves the wall bare.
-- Getting it there: `~/apps/tv/home-screen/deploy.sh --web-only` pushes all of `web/` (the app reloads the page next time it comes to the front). For a daily or one-off data push from nytl, copying into `tv/home-screen/web/nytl.json` and running that is simplest. Every push to the TV gets a line in `tv/home-screen/docs/ADB-LOG.md`. **Don't edit the `tv` repo without saying so**: home-screen is a step-by-step project (its DECISIONS.md).
-- About 10 headlines a date makes a loop of a few minutes at 6 letters a second.
+**Files.**
+- `scripts/core.py`: fetch "on this day", the `claude -p` door, writer, checker (shared by history and news), `settle()` (keep or correct after checking).
+- `scripts/build.py`: dates → `history/MM-DD.json` (tracked). Drops events linking to an article already used on another date. `--month MM`, `--all`, `--force`.
+- `scripts/news.py`: Wikipedia Current Events (yesterday and today, UTC; leaf bullets with their parent bullets as context), WPR (`wpr.org/feed`), Michigan Public (`michiganpublic.org/news.rss`), last ~30 hours. ~5 headlines → `news/YYYY-MM-DD-{am,pm}.json` (tracked).
+- `scripts/render.py`: every date shuffled with a fixed seed; today's key gets the latest edition mixed in.
+- `scripts/trial.py`: unchanged, the record of how trial 1 was made.
 
-**Backend steps:**
-1. **Done 2026-12-17.** `scripts/core.py` (fetch, `claude -p`, writer, checker), `scripts/build.py` (dates → `history/MM-DD.json`, tracked), `scripts/render.py` (`history/` → `out/nytl.json` in the TV's shape; `out/` is ignored). Fixes from trial 1: the writer names each headline's own article (used for the checker's source and the answer link); events linking to an article already used on another date are dropped before writing (verified: building 12-26 first drops 05-23's Tu-144 crash and nothing else); the checker gets STYLE.md and corrects leaks as well as falsehoods. Built so far: 05-23, 11-17, 12-26 (34 headlines, ~38s a date). `scripts/trial.py` is left as it was, the record of how trial 1 was made.
-2. **History pace (Acacia, 2026-12-17):** not all at once. 12-18 to 12-22 built that night (plus the trial dates 05-23, 11-17, 12-26). From then on, each day's 5 AM run builds the earliest unbuilt date after today, keeping a ~5-day buffer.
-3. **Next: the twice-daily run** (proposed, waiting on Acacia's go-ahead). Today's news at **5 AM and 1 PM**: ~5 news headlines each time mixed among the ~10 history ones; the 1 PM set **replaces** the morning's, and the 1 PM writer sees the morning's so a story that moved on can come back as its update. Sources and register in DECISIONS.md. **The TV side needs a change** (home-screen is step by step): `web/ui.js`'s `loadTape()` only fetches `nytl.json` when the date key changes, and the app reloads on a new push only when it comes to the front, so a 1 PM push wouldn't show while the screensaver runs. Pushing the data means a `deploy.sh --web-only` (or a lighter push of just nytl.json) twice a day from the timer, plus an ADB-LOG.md convention for routine pushes.
+**Built:** 05-23, 11-17, 12-17 to 12-22, 12-26. Today's tape on 12-17 was 12 history + 6 news. **On the TV:** Windowsill rereads `nytl.json` once a minute and restarts the tape only if today's headlines changed (`tv` repo, `web/ui.js`); the demo date is gone, so it follows today.
 
-**Checker, as of 12-18 to 12-22:** the stricter name rule works (Paine, Ibsen, Goetz's "subway vigilante" nickname all became roles), but it can overcorrect: Paine's "These are the times that try men's souls" became the flat "Revolution's best-known pamphleteer publishes a new pamphlet". It also missed Beethoven. Worth Acacia's eye.
+**Checker:** catches people-as-roles now (Paine, Ibsen, Goetz's "subway vigilante"), missed Beethoven, and once cut a famous quote (now a rule: quotes stay). Corrections are rare (0–2 a date).
+
+## Next
+
+Nothing queued. Watch the first 5 AM and 1 PM runs (12-18): the morning edition has never run, and the 1 PM run is the first with a morning set to update. Ideas not started: recent deaths as a news source (named in DECISIONS.md); a hub page for looking up answers.
 
 ## Open questions
 

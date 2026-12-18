@@ -21,6 +21,10 @@ Replace a name with a description when the name works as a lookup key for the ye
 
 Place and era words ("Constantinople", "Soviet", "Confederate") narrow the window. That's sometimes fine, as with "Riots in Constantinople end", but use them knowingly.
 
+## Quotes
+
+Famous quotes stay, even when they point to the year (Acacia, after "These are the times that try men's souls" was cut from a headline). The person who said it can still become their role: "Pamphleteer writes: 'These are the times that try men's souls'".
+
 ## Numbers
 
 Keep a striking number: "1,000 medical students riot", "kills 695", "dives 100 m", "300 million yen robbery". When the source has a number that makes the story, use it: Acacia wanted the depth in "world's largest cave shaft discovered".

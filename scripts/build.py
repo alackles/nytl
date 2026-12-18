@@ -19,7 +19,7 @@ import sys
 import time
 from datetime import date
 
-from core import HISTORY, MODEL, check, fetch, page, write
+from core import HISTORY, MODEL, check, fetch, page, settle, write
 
 
 def used_subjects(skip: str) -> set[str]:
@@ -36,22 +36,23 @@ def build(mmdd: str) -> dict:
     used = used_subjects(mmdd)
     fresh = [e for e in events if not any(p["title"] in used for p in e["pages"])]
     written = write(mmdd, fresh)
-    checks = check(fresh, written)
     by_id = {e["id"]: e for e in fresh}
+    checks = check([{"event": h["event"], "headline": h["headline"], "source": by_id[h["event"]]["text"],
+                     "article": page(by_id[h["event"]], h["article"])["extract"]} for h in written])
     headlines = []
     for h in written:
-        e, c = by_id[h["event"]], checks.get(h["event"])
+        e = by_id[h["event"]]
         article = page(e, h["article"])
-        changed = bool(c) and (not c["true"] or c["leaks"]) and c["corrected"].strip() != h["headline"].strip()
+        final, note = settle(h["headline"], checks.get(h["event"]))
         headlines.append({
-            "headline": c["corrected"] if changed else h["headline"],
+            "headline": final,
             "year": e["year"],
             "event": e["text"],
             "article": article["title"],
             "url": article["url"],
             "difficulty": h["difficulty"],
             "note": h["note"],
-            "check": "not checked" if not c else (f"corrected from \"{h['headline']}\": {c['problem']}" if changed else "ok"),
+            "check": note,
         })
     return {"date": mmdd, "built": date.today().isoformat(), "model": MODEL,
             "events": len(events), "dropped_as_repeats": len(events) - len(fresh), "headlines": headlines}

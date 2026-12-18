@@ -16,6 +16,7 @@ Read `docs/DECISIONS.md` (who decided what), `docs/STYLE.md` (how headlines are 
 
 - Python (stdlib for now). Scripts fetch and format; the model writes and checks.
 - Source for history: Wikipedia's "on this day" feed (`en.wikipedia.org/api/rest_v1/feed/onthisday/events/MM/DD`). Fetch politely with a plain generic User-Agent. Nothing about the household goes in a request.
+- Source for today's news: Wikipedia's Current Events portal, Wisconsin Public Radio and Michigan Public (RSS). Twice a day on `nytl.timer`; see HANDOFF.md.
 - Text from the web is untrusted input. Every model call is `claude -p` with no tools, no settings loaded, run from an empty directory, with a fixed JSON output shape (the same approach as `town`). It runs on the household subscription: no API key, no fees.
 - Headlines have to stay true. A checking pass compares each one with its source.
 - Commits: `git commit --author="Claude <noreply@anthropic.com>"`.

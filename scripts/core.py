@@ -121,10 +121,12 @@ def write(mmdd: str, events: list[dict]) -> list[dict]:
 
 # ---------- checker ----------
 
-CHECKER = """You fact-check headlines for New York Timeless, a household history guessing game. Each headline rewrites a Wikipedia event as if it were this morning's news, deliberately hiding the year. Vagueness is intended and fine. Two things are not:
+CHECKER = """You fact-check headlines for New York Timeless, a household history guessing game. Most headlines rewrite a Wikipedia event as if it were this morning's news, deliberately hiding the year. Vagueness is intended and fine. Two things are not:
 
 1. FALSE: the headline says something the source does not support, or shortening changed the meaning (e.g. "last Sumatran rhino dies" when it was the last one in Malaysia). A vague headline is not false.
-2. LEAK: the headline gives the year away. That means a year, century, or dating word ("ancient", "colonial", "first since ..."); or a name or phrase that works as a lookup key for the year. Apply the style guide's rule on people strictly: a person's name stays only when the news is the person themselves (Bonnie and Clyde killed in ambush); when they are in the story because of their role, the name must become that role as it was at the time (Babe Ruth sold to the Yankees -> "star player"; Sir Walter Raleigh tried for treason -> "former governor of Jersey"). Era hints that only narrow it to a few decades are fine and intended.
+2. LEAK: the headline gives the year away. That means a year, century, or dating word ("ancient", "colonial", "first since ..."); or a name or phrase that works as a lookup key for the year. Apply the style guide's rule on people strictly: a person's name stays only when the news is the person themselves (Bonnie and Clyde killed in ambush); when they are in the story because of their role, the name must become that role as it was at the time (Babe Ruth sold to the Yankees -> "star player"; Sir Walter Raleigh tried for treason -> "former governor of Jersey"). Era hints that only narrow it to a few decades are fine and intended. A famous quote is not a leak: quotes stay, even when they point to the year (the person saying it can still become their role).
+
+Some headlines rewrite today's news rather than history. The same two rules apply: the source is the news story, and a leak is anything that makes it obvious the story is from today.
 
 For each headline, judge both. If it is false or leaks, give a corrected headline in the same voice that is true and doesn't leak, changing as little as possible. If it is fine, repeat it unchanged as the corrected headline. Don't correct for taste alone.
 
@@ -152,10 +154,17 @@ CHECK_SCHEMA = {
 }
 
 
-def check(events: list[dict], written: list[dict]) -> dict[int, dict]:
-    by_id = {e["id"]: e for e in events}
-    items = [{"event": h["event"], "headline": h["headline"], "source": by_id[h["event"]]["text"],
-              "article": page(by_id[h["event"]], h["article"])["extract"]} for h in written]
+def check(items: list[dict]) -> dict[int, dict]:
+    """items: {"event": id, "headline", "source": the event or story text, "article": more context}."""
     style, _ = style_and_examples()
     checks = ask(CHECKER.format(style=style), json.dumps(items, ensure_ascii=False, indent=1), CHECK_SCHEMA)["checks"]
     return {c["event"]: c for c in checks}
+
+
+def settle(headline: str, c: dict | None) -> tuple[str, str]:
+    """The headline to keep after checking, and the check note."""
+    if not c:
+        return headline, "not checked"
+    if (not c["true"] or c["leaks"]) and c["corrected"].strip() != headline.strip():
+        return c["corrected"], f"corrected from \"{headline}\": {c['problem']}"
+    return headline, "ok"

@@ -1,0 +1,11 @@
+[Unit]
+Description=nytl: the 5 AM and 1 PM editions
+
+[Timer]
+OnCalendar=*-*-* 05:00:00
+OnCalendar=*-*-* 13:00:00
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

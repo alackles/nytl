@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-17",
+ "run": "pm",
+ "built": "2026-12-17T21:22",
+ "model": "opus",
+ "stories": 39,
+ "headlines": [
+  {
+   "headline": "Asiana Airlines makes its final flight before merging into Korean Air",
+   "source": "Wikipedia Current Events",
+   "story": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+   "url": "https://m-en.yna.co.kr/view/AEN20261216002551320",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "Airline names keep it fair; the merger feels like it could be any year since the jet age",
+   "check": "ok"
+  },
+  {
+   "headline": "Nigeria's national power grid fails, blacking out much of the country",
+   "source": "Wikipedia Current Events",
+   "story": "Nigeria experiences a major widespread power outage across the country following the failure of the national power grid.",
+   "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "A grid failure has happened often enough that it doesn't point to one year; 'much of' stays true to the source",
+   "check": "ok"
+  },
+  {
+   "headline": "British prime minister proposes replacing the House of Lords with an elected senate",
+   "source": "Wikipedia Current Events",
+   "story": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+   "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "Name swapped for role, '700-year-old' dropped; Lords reform has been news for a century",
+   "check": "ok"
+  },
+  {
+   "headline": "Shipwreck hunters seeking a lost jet in Lake Superior find an upright schooner instead",
+   "source": "Michigan Public",
+   "story": "A shipwreck discovery brings a piece of Marquette's history back to the surface",
+   "url": "https://www.michiganpublic.org/environment-climate-change/2026-12-17/a-shipwreck-discovery-brings-a-piece-of-marquettes-history-back-to-the-surface",
+   "published": "2026-12-18T01:56:00+00:00",
+   "updates": "",
+   "note": "An odd story; 'jet' sets an early limit but leaves decades open, and '150-year-old' was cut",
+   "check": "ok"
+  },
+  {
+   "headline": "Bayfield's Big Top Chautauqua calls it quits, but the blue tent stays",
+   "source": "Wisconsin Public Radio",
+   "story": "Curtain closes at Big Top Chautauqua — but the blue canvas tent will stay",
+   "url": "https://www.wpr.org/news/big-top-chautauqua-closing",
+   "published": "2026-12-17T11:00:00+00:00",
+   "updates": "",
+   "note": "Local Wisconsin story; 'since 1986' was left out so the year stays hidden",
+   "check": "ok"
+  },
+  {
+   "headline": "Study finds Great Lakes wild mallards have declined 40%",
+   "source": "Michigan Public",
+   "story": "New study finds mallards declining 40% in Great Lakes since 2000",
+   "url": "https://www.michiganpublic.org/environment-climate-change/2026-12-16/new-study-finds-mallards-declining-40-in-great-lakes-since-2000",
+   "published": "2026-12-16T23:05:00+00:00",
+   "updates": "",
+   "note": "Kept the striking number but dropped 'since 2000'",
+   "check": "ok"
+  }
+ ]
+}

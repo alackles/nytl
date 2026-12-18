@@ -1,0 +1,11 @@
+[Unit]
+Description=nytl: news (and at 5 AM, the next history date), render, push to the TV
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/apps/nytl
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin
+# am before noon, pm after (so a run caught up after downtime picks the right edition)
+ExecStart=/usr/bin/python3 scripts/run.py
+TimeoutStartSec=30min
