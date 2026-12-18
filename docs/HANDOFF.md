@@ -26,10 +26,12 @@ The visuals are done and **live on the TV** (2026-12-17) with a demo date. What'
 - Getting it there: `~/apps/tv/home-screen/deploy.sh --web-only` pushes all of `web/` (the app reloads the page next time it comes to the front). For a daily or one-off data push from nytl, copying into `tv/home-screen/web/nytl.json` and running that is simplest. Every push to the TV gets a line in `tv/home-screen/docs/ADB-LOG.md`. **Don't edit the `tv` repo without saying so**: home-screen is a step-by-step project (its DECISIONS.md).
 - About 10 headlines a date makes a loop of a few minutes at 6 letters a second.
 
-**Backend steps (proposed, not yet approved):**
-1. Fix trial 1's known issues: pick the event's best-matching article, not the first; give the writer the other dates' already-used subjects so it doesn't repeat (the Soviet supersonic airliner showed up twice); make the checker stricter about leaks.
-2. Build all 366 dates once (history repeats every year), store them in the repo, render `nytl.json`.
-3. Later: today's news mixed in (Wikipedia Current Events, Wisconsin Public Radio, recent deaths; the register Acacia described in DECISIONS.md), on a daily timer like `town`.
+**Backend steps:**
+1. **Done 2026-12-17.** `scripts/core.py` (fetch, `claude -p`, writer, checker), `scripts/build.py` (dates → `history/MM-DD.json`, tracked), `scripts/render.py` (`history/` → `out/nytl.json` in the TV's shape; `out/` is ignored). Fixes from trial 1: the writer names each headline's own article (used for the checker's source and the answer link); events linking to an article already used on another date are dropped before writing (verified: building 12-26 first drops 05-23's Tu-144 crash and nothing else); the checker gets STYLE.md and corrects leaks as well as falsehoods. Built so far: 05-23, 11-17, 12-26 (34 headlines, ~38s a date). `scripts/trial.py` is left as it was, the record of how trial 1 was made.
+2. **Next, waiting on Acacia:** build the remaining 363 dates (`build.py --month MM` or `--all`; about 4 hours of opus at ~38s a date, on the household subscription). Then render and push to the TV (a `tv` repo change: copy into `tv/home-screen/web/nytl.json`, drop `"date"` from its config, `deploy.sh --web-only`, log it in ADB-LOG.md).
+3. Today's news, pulled **twice a day, around 5 AM and 1 PM** (Acacia, 2026-12-17; Claude's reading is that this is about today's news, not the history set). Sources and register in DECISIONS.md. Open: does the 1 PM pull replace the morning's headlines or add to them; how many news headlines go in among the ~10 history ones; how the data reaches the TV twice a day (an adb push each time).
+
+**Still true after step 1:** the checker passes nearly everything (1 correction in 34, again a small one: Pierre Curie was a physicist, not a chemist). The stricter name rule wasn't really tested, because this run's writer didn't pick Babe Ruth or Raleigh.
 
 ## Open questions
 

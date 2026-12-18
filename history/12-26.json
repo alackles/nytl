@@ -1,0 +1,129 @@
+{
+ "date": "12-26",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 52,
+ "dropped_as_repeats": 0,
+ "headlines": [
+  {
+   "headline": "Massive undersea quake off Sumatra sends tsunami across the Indian Ocean",
+   "year": 2004,
+   "event": "The 9.1–9.3 Mw Indian Ocean earthquake shakes northern Sumatra with a maximum Mercalli intensity of IX (Violent). One of the largest observed tsunamis, it affected coastal and partially mainland areas of Thailand, India, Sri Lanka, the Maldives, Malaysia, Myanmar, Bangladesh, and Indonesia; death toll is estimated at 227,898.",
+   "article": "2004 Indian Ocean earthquake and tsunami",
+   "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+   "difficulty": "easy",
+   "note": "A well-known event; leaving out the death toll keeps it true for the morning it happened.",
+   "check": "ok"
+  },
+  {
+   "headline": "Soviet parliament votes the Soviet Union out of existence",
+   "year": 1991,
+   "event": "The Supreme Soviet of the Soviet Union meets and formally dissolves the Soviet Union, ending the Cold War.",
+   "article": "Dissolution of the Soviet Union",
+   "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+   "difficulty": "easy",
+   "note": "An easy staple: everyone knows the year, but it's still fun to say out loud.",
+   "check": "ok"
+  },
+  {
+   "headline": "Airmen report unexplained lights in an English forest",
+   "year": 1980,
+   "event": "Witnesses report the first of several sightings of unexplained lights near RAF Woodbridge, in Rendlesham Forest, Suffolk, England, United Kingdom, an incident called \"Britain's Roswell\".",
+   "article": "Rendlesham Forest incident",
+   "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+   "difficulty": "medium",
+   "note": "No 'Roswell' or base name, so it could be any year from the 1940s on.",
+   "check": "ok"
+  },
+  {
+   "headline": "Cars set off from Paris on a race to Dakar",
+   "year": 1978,
+   "event": "The inaugural Paris-Dakar Rally begins.",
+   "article": "Dakar Rally",
+   "url": "https://en.wikipedia.org/wiki/Dakar_Rally",
+   "difficulty": "medium",
+   "note": "Reads like an early motoring stunt, but it's the first Paris–Dakar Rally.",
+   "check": "ok"
+  },
+  {
+   "headline": "Soviet supersonic jet enters commercial service",
+   "year": 1975,
+   "event": "Tu-144, the world's first commercial supersonic aircraft, surpassing Mach 2, goes into service.",
+   "article": "Tupolev Tu-144",
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-144",
+   "difficulty": "medium",
+   "note": "'Soviet' sets a window, and Concorde is the obvious wrong guess.",
+   "check": "ok"
+  },
+  {
+   "headline": "Long Beach professor celebrates the first Kwanzaa",
+   "year": 1966,
+   "event": "The first Kwanzaa is celebrated by Maulana Karenga, the chair of Black Studies at California State University, Long Beach.",
+   "article": "Kwanzaa",
+   "url": "https://en.wikipedia.org/wiki/Kwanzaa",
+   "difficulty": "medium",
+   "note": "Kwanzaa keeps its name, like the style guide's example. People can argue from the 1960s to the '70s.",
+   "check": "ok"
+  },
+  {
+   "headline": "British band releases 'I Want to Hold Your Hand' in America",
+   "year": 1963,
+   "event": "The Beatles' \"I Want to Hold Your Hand\" and \"I Saw Her Standing There\" are released in the United States, marking the beginning of Beatlemania on an international level.",
+   "article": "I Want to Hold Your Hand",
+   "url": "https://en.wikipedia.org/wiki/I_Want_to_Hold_Your_Hand",
+   "difficulty": "easy",
+   "note": "The band name is hidden, but the song gives it away to most people.",
+   "check": "ok"
+  },
+  {
+   "headline": "Thanksgiving fixed by law to the fourth Thursday in November",
+   "year": 1941,
+   "event": "U.S. President Franklin D. Roosevelt signs a bill establishing the fourth Thursday in November as Thanksgiving Day in the United States.",
+   "article": "Thanksgiving (United States)",
+   "url": "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)",
+   "difficulty": "hard",
+   "note": "Most people assume this was always the rule.",
+   "check": "ok"
+  },
+  {
+   "headline": "Husband-and-wife scientists announce a new element: radium",
+   "year": 1898,
+   "event": "Marie and Pierre Curie announce the isolation of radium.",
+   "article": "Radium",
+   "url": "https://en.wikipedia.org/wiki/Radium",
+   "difficulty": "medium",
+   "note": "The Curies become a role. The element name narrows it down without giving it away.",
+   "check": "corrected from \"Husband-and-wife chemists announce a new element: radium\": Pierre Curie was a physicist, so 'chemists' misdescribes the pair."
+  },
+  {
+   "headline": "Sheffield FC and Hallam FC meet in a football match",
+   "year": 1860,
+   "event": "First Rules derby is held between Sheffield F.C. and Hallam F.C., the oldest football fixture in the world.",
+   "article": "Rules derby",
+   "url": "https://en.wikipedia.org/wiki/Rules_derby",
+   "difficulty": "hard",
+   "note": "Sounds like any weekend fixture, but it's the first game of the world's oldest football fixture.",
+   "check": "ok"
+  },
+  {
+   "headline": "Mathematician writes to a friend announcing eight-dimensional numbers",
+   "year": 1843,
+   "event": "The discovery of octonions by John T. Graves, who denoted them with a boldface O, was announced to his mathematician friend William Hamilton, discoverer of quaternions, in a letter on this date.",
+   "article": "Octonion",
+   "url": "https://en.wikipedia.org/wiki/Octonion",
+   "difficulty": "hard",
+   "note": "A science oddity with the names removed. It could be from any century.",
+   "check": "ok"
+  },
+  {
+   "headline": "Theater fire in Richmond kills 72, including the governor",
+   "year": 1811,
+   "event": "A theater fire in Richmond, Virginia kills 72 people, including the Governor of Virginia George William Smith and the president of the First National Bank of Virginia Abraham B. Venable.",
+   "article": "Richmond Theatre fire",
+   "url": "https://en.wikipedia.org/wiki/Richmond_Theatre_fire",
+   "difficulty": "hard",
+   "note": "Keeps the striking number. Theater fires happened in many eras.",
+   "check": "ok"
+  }
+ ]
+}

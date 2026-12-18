@@ -4,3 +4,5 @@ __pycache__/
 .env.*
 # Fetched source data and model scratch space are rebuilt by a run.
 data/
+# The TV file is rendered from history/ by scripts/render.py.
+out/

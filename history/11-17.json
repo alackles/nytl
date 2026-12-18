@@ -1,0 +1,119 @@
+{
+ "date": "11-17",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 59,
+ "dropped_as_repeats": 0,
+ "headlines": [
+  {
+   "headline": "Network cuts away from a football game's finish to air Heidi",
+   "year": 1968,
+   "event": "Viewers of the Raiders–Jets football game in the eastern United States are denied the opportunity to watch its exciting finish when NBC broadcasts Heidi instead, prompting changes to sports broadcasting in the U.S.",
+   "article": "Heidi Game",
+   "url": "https://en.wikipedia.org/wiki/Heidi_Game",
+   "difficulty": "medium",
+   "note": "Keeps Heidi: the oddity is the story, and the TV era still leaves decades to argue over",
+   "check": "ok"
+  },
+  {
+   "headline": "Japanese cargo jet crew reports a UFO over Alaska",
+   "year": 1986,
+   "event": "The flight crew of Japan Airlines Flight 1628 are involved in a UFO sighting incident while flying over Alaska.",
+   "article": "Japan Air Lines Cargo Flight 1628",
+   "url": "https://en.wikipedia.org/wiki/Japan_Air_Lines_Cargo_Flight_1628",
+   "difficulty": "hard",
+   "note": "Strange human story; UFO reports fit any decade after the 1940s",
+   "check": "ok"
+  },
+  {
+   "headline": "First robot rover lands on the Moon",
+   "year": 1970,
+   "event": "Luna programme: The Soviet Union lands Lunokhod 1 on Mare Imbrium (Sea of Rains) on the Moon. This is the first roving remote-controlled robot to land on another world and is released by the orbiting Luna 17 spacecraft.",
+   "article": "Lunokhod 1",
+   "url": "https://en.wikipedia.org/wiki/Lunokhod_1",
+   "difficulty": "medium",
+   "note": "Leaves out Soviet and Lunokhod so it could be any decade from the 60s on",
+   "check": "ok"
+  },
+  {
+   "headline": "Scientists observe the principle of the transistor",
+   "year": 1947,
+   "event": "American scientists John Bardeen and Walter Houser Brattain observe the basic principles of the transistor, a key element for the electronics revolution of the 20th century.",
+   "article": "Transistor",
+   "url": "https://en.wikipedia.org/wiki/Transistor",
+   "difficulty": "medium",
+   "note": "Science milestone; names dropped, so you have to work out when electronics went solid-state",
+   "check": "ok"
+  },
+  {
+   "headline": "The Suez Canal opens",
+   "year": 1869,
+   "event": "In Egypt, the Suez Canal, linking the Mediterranean Sea with the Red Sea, is inaugurated.",
+   "article": "Suez Canal",
+   "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+   "difficulty": "medium",
+   "note": "A big staple, kept short like the St. Lawrence Seaway example",
+   "check": "ok"
+  },
+  {
+   "headline": "President tells newspaper editors \"I am not a crook\"",
+   "year": 1973,
+   "event": "Watergate scandal: In Orlando, Florida, U.S. President Richard Nixon tells 400 Associated Press managing editors \"I am not a crook.\"",
+   "article": "Watergate scandal",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal",
+   "difficulty": "easy",
+   "note": "The famous quote gives it away; no name needed",
+   "check": "ok"
+  },
+  {
+   "headline": "Last residents of Ireland's Blasket Islands moved to the mainland",
+   "year": 1953,
+   "event": "The remaining human inhabitants of the Blasket Islands, County Kerry, Ireland, are evacuated to the mainland.",
+   "article": "Blasket Islands",
+   "url": "https://en.wikipedia.org/wiki/Blasket_Islands",
+   "difficulty": "hard",
+   "note": "Kept the name for a place that empties out; hard to date",
+   "check": "ok"
+  },
+  {
+   "headline": "New hockey league begins play in Pittsburgh",
+   "year": 1896,
+   "event": "The Western Pennsylvania Hockey League, which later became the first ice hockey league to openly trade and hire players, began play at Pittsburgh's Schenley Park Casino.",
+   "article": "Western Pennsylvania Hockey League",
+   "url": "https://en.wikipedia.org/wiki/Western_Pennsylvania_Hockey_League",
+   "difficulty": "hard",
+   "note": "Leaves out the later pro-player first so it stays true on the day; sounds like it could be any era",
+   "check": "ok"
+  },
+  {
+   "headline": "Chilean earthquake sends a tsunami that damages Japan's coast",
+   "year": 1837,
+   "event": "An earthquake in Valdivia, south-central Chile, causes a tsunami that leads to significant destruction along Japan's coast.",
+   "article": "1837 Valdivia earthquake",
+   "url": "https://en.wikipedia.org/wiki/1837_Valdivia_earthquake",
+   "difficulty": "hard",
+   "note": "The tsunami crossing the Pacific is the strange part; it could be any century",
+   "check": "ok"
+  },
+  {
+   "headline": "Action movie star sworn in as governor of California",
+   "year": 2003,
+   "event": "Actor Arnold Schwarzenegger's tenure as the governor of California begins.",
+   "article": "Arnold Schwarzenegger",
+   "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+   "difficulty": "easy",
+   "note": "Role replaces the name; a careless guesser might think of Reagan",
+   "check": "ok"
+  },
+  {
+   "headline": "Congress meets in Washington for the first time",
+   "year": 1800,
+   "event": "The United States Congress holds its first session in Washington, D.C.",
+   "article": "6th United States Congress",
+   "url": "https://en.wikipedia.org/wiki/6th_United_States_Congress",
+   "difficulty": "medium",
+   "note": "Sounds like a newcomer's first day, but it's the move of the whole government",
+   "check": "ok"
+  }
+ ]
+}

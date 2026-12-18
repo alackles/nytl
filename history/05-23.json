@@ -1,0 +1,119 @@
+{
+ "date": "05-23",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 54,
+ "dropped_as_repeats": 0,
+ "headlines": [
+  {
+   "headline": "Bonnie and Clyde killed in police ambush in Louisiana",
+   "year": 1934,
+   "event": "American bank robbers Bonnie and Clyde are ambushed by police and killed in Bienville Parish, Louisiana.",
+   "article": "Bonnie and Clyde",
+   "url": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde",
+   "difficulty": "easy",
+   "note": "The pair are the story, so the names stay. An easy staple.",
+   "check": "ok"
+  },
+  {
+   "headline": "Three officials thrown from a Prague castle window; all survive",
+   "year": 1618,
+   "event": "The Third Defenestration of Prague precipitates the Thirty Years' War.",
+   "article": "Defenestrations of Prague",
+   "url": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+   "difficulty": "medium",
+   "note": "Older wildcard. Leaving out 'defenestration' keeps it from being too easy, and the survival is the odd hook.",
+   "check": "ok"
+  },
+  {
+   "headline": "Vienna instrument maker patents the accordion",
+   "year": 1829,
+   "event": "Accordion patent granted to Cyrill Demian in Vienna, Austrian Empire.",
+   "article": "Accordion",
+   "url": "https://en.wikipedia.org/wiki/Accordion",
+   "difficulty": "hard",
+   "note": "Obscure inventor replaced by his role. 'Vienna' gives no clue to the date.",
+   "check": "ok"
+  },
+  {
+   "headline": "Canada creates the North-West Mounted Police",
+   "year": 1873,
+   "event": "The Canadian Parliament establishes the North-West Mounted Police, the forerunner of the Royal Canadian Mounted Police.",
+   "article": "North-West Mounted Police",
+   "url": "https://en.wikipedia.org/wiki/North-West_Mounted_Police",
+   "difficulty": "medium",
+   "note": "The old name hints at the frontier era without giving the date away.",
+   "check": "ok"
+  },
+  {
+   "headline": "New York Public Library is dedicated",
+   "year": 1911,
+   "event": "The New York Public Library is dedicated.",
+   "article": "New York Public Library",
+   "url": "https://en.wikipedia.org/wiki/New_York_Public_Library",
+   "difficulty": "medium",
+   "note": "Plain staple. You can argue your way to the decade.",
+   "check": "ok"
+  },
+  {
+   "headline": "Navy submarine sinks on test dive off New Hampshire; 33 trapped alive",
+   "year": 1939,
+   "event": "The U.S. Navy submarine USS Squalus sinks off the coast of New Hampshire during a test dive, causing the death of 24 sailors and two civilian technicians. The remaining 32 sailors and one civilian naval architect are rescued the following day.",
+   "article": "USS Sailfish (SS-192)",
+   "url": "https://en.wikipedia.org/wiki/USS_Sailfish_(SS-192)",
+   "difficulty": "hard",
+   "note": "Told as breaking news, before the next day's rescue. True on the day: 33 still alive inside.",
+   "check": "ok"
+  },
+  {
+   "headline": "Tsunami from Chilean earthquake kills 61 in Hilo, Hawaii",
+   "year": 1960,
+   "event": "A tsunami caused by an earthquake in Chile the previous day kills 61 people in Hilo, Hawaii.",
+   "article": "1960 Valdivia earthquake",
+   "url": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake",
+   "difficulty": "medium",
+   "note": "Keeps the striking number. The tsunami crossing the whole Pacific is the hook.",
+   "check": "ok"
+  },
+  {
+   "headline": "The Shining opens on just 10 screens in New York and LA",
+   "year": 1980,
+   "event": "The Shining, the psychological horror film directed by Stanley Kubrick, is premiered on 10 screens in New York City and Los Angeles on the Memorial Day weekend.",
+   "article": "The Shining (film)",
+   "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+   "difficulty": "medium",
+   "note": "Kubrick's name is left out. The small 10-screen release is the odd detail.",
+   "check": "ok"
+  },
+  {
+   "headline": "New programming language Java is released",
+   "year": 1995,
+   "event": "The first version of the Java programming language is released.",
+   "article": "Java (programming language)",
+   "url": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+   "difficulty": "medium",
+   "note": "Tech milestone. It sounds like today's news, so you have to know the dot-com era.",
+   "check": "ok"
+  },
+  {
+   "headline": "Interstate bridge collapses into Washington's Skagit River",
+   "year": 2013,
+   "event": "A freeway bridge carrying Interstate 5 over the Skagit River collapses in Mount Vernon, Washington.",
+   "article": "I-5 Skagit River bridge collapse",
+   "url": "https://en.wikipedia.org/wiki/I-5_Skagit_River_bridge_collapse",
+   "difficulty": "hard",
+   "note": "Modern disaster with no names. Very hard to pin to a year.",
+   "check": "ok"
+  },
+  {
+   "headline": "Belarus forces passenger jet to land to arrest a dissident journalist",
+   "year": 2021,
+   "event": "Ryanair Flight 4978 is forced to land by Belarusian authorities to detain dissident journalist Roman Protasevich.",
+   "article": "Ryanair Flight 4978",
+   "url": "https://en.wikipedia.org/wiki/Ryanair_Flight_4978",
+   "difficulty": "medium",
+   "note": "Journalist's name hidden. 'Belarus' narrows it to after the Soviet era.",
+   "check": "ok"
+  }
+ ]
+}
