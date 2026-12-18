@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-18",
+ "run": "am",
+ "built": "2026-12-18T05:01",
+ "model": "opus",
+ "stories": 38,
+ "headlines": [
+  {
+   "headline": "Searchers hunting a lost jet in Lake Superior find an upright schooner instead",
+   "source": "Michigan Public",
+   "story": "A shipwreck discovery brings a piece of Marquette's history back to the surface",
+   "url": "https://www.michiganpublic.org/environment-climate-change/2026-12-17/a-shipwreck-discovery-brings-a-piece-of-marquettes-history-back-to-the-surface",
+   "published": "2026-12-18T01:56:00+00:00",
+   "updates": "",
+   "note": "An oddity that could be any year; I left out the '150-year-old' age so the wreck doesn't hint at the year.",
+   "check": "ok"
+  },
+  {
+   "headline": "South Korean airline flies its last flight before a merger",
+   "source": "Wikipedia Current Events",
+   "story": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+   "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "Kept both airline names: you need to know the airline history to date it, and the headline stays true (merges, not shuts down).",
+   "check": "corrected from \"Asiana Airlines flies its last flight before merging into Korean Air\": The Asiana and Korean Air names are a lookup key. The Asiana–Korean Air merger is well-known recent news, so the names show the story is from today."
+  },
+  {
+   "headline": "Gibraltar gets its first woman chief minister",
+   "source": "Wikipedia Current Events",
+   "story": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
+   "url": "https://www.euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "A milestone with no name; most people won't know when it happened.",
+   "check": "ok"
+  },
+  {
+   "headline": "Nigeria's national power grid collapses",
+   "source": "Wikipedia Current Events",
+   "story": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
+   "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "Nigeria's grid has failed many times, so this is hard to pin to a year. Says 'collapses', not 'whole country blacked out', to stay true to 'widespread'.",
+   "check": "ok"
+  },
+  {
+   "headline": "Bayfield's Big Top Chautauqua calls it quits",
+   "source": "Wisconsin Public Radio",
+   "story": "Curtain closes at Big Top Chautauqua — but the blue canvas tent will stay",
+   "url": "https://www.wpr.org/news/big-top-chautauqua-closing",
+   "published": "2026-12-17T11:00:00+00:00",
+   "updates": "",
+   "note": "Wisconsin story; I left out 'since 1986' so the headline doesn't show it's an ending.",
+   "check": "ok"
+  },
+  {
+   "headline": "Michigan utility to close 13 hydroelectric dams",
+   "source": "Michigan Public",
+   "story": "Consumers Energy plans to decommission 13 hydroelectric dams after state rejects sale",
+   "url": "https://www.michiganpublic.org/transportation-infrastructure/2026-12-17/consumers-energy-hydroelectric-dams-michigan",
+   "published": "2026-12-17T21:35:17+00:00",
+   "updates": "",
+   "note": "Michigan story; 'utility' replaces Consumers Energy, and 13 is the striking number.",
+   "check": "ok"
+  }
+ ]
+}

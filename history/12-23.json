@@ -1,0 +1,119 @@
+{
+ "date": "12-23",
+ "built": "2026-12-18",
+ "model": "opus",
+ "events": 50,
+ "dropped_as_repeats": 1,
+ "headlines": [
+  {
+   "headline": "Commander-in-chief of the Continental Army resigns his command",
+   "year": 1783,
+   "event": "George Washington resigns as commander-in-chief of the Continental Army at the Maryland State House in Annapolis, Maryland.",
+   "article": "George Washington's resignation as commander-in-chief",
+   "url": "https://en.wikipedia.org/wiki/George_Washington's_resignation_as_commander-in-chief",
+   "difficulty": "easy",
+   "note": "An early staple. The name stays because the news is Washington himself.",
+   "check": "corrected from \"General Washington resigns his command of the army\": 'General Washington' is a lookup key for the year; he is in the story because of his role as commander-in-chief, so the name should become that role."
+  },
+  {
+   "headline": "New novel 'Emma' out from the author of Pride and Prejudice",
+   "year": 1815,
+   "event": "The novel Emma by Jane Austen is first published.",
+   "article": "Emma (novel)",
+   "url": "https://en.wikipedia.org/wiki/Emma_(novel)",
+   "difficulty": "medium",
+   "note": "Uses the anonymous byline from the title page, so the guesser has to place Austen's career.",
+   "check": "ok"
+  },
+  {
+   "headline": "Upstate paper prints anonymous poem: ''Twas the night before Christmas'",
+   "year": 1823,
+   "event": "The poem \"Account of a Visit from St. Nicholas\", also known as \"'Twas the Night Before Christmas\", is published anonymously in the Troy Sentinel.",
+   "article": "A Visit from St. Nicholas",
+   "url": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
+   "difficulty": "medium",
+   "note": "The famous line stays, but the poem feels so timeless that the decade is hard to pin down.",
+   "check": "ok"
+  },
+  {
+   "headline": "Hansel and Gretel opera premieres tonight",
+   "year": 1893,
+   "event": "The opera Hansel and Gretel by Engelbert Humperdinck is first performed.",
+   "article": "Hansel and Gretel (opera)",
+   "url": "https://en.wikipedia.org/wiki/Hansel_and_Gretel_(opera)",
+   "difficulty": "hard",
+   "note": "Takes the 'doctor who premieres tonight' form. The fairy tale is much older than the opera, which is the trap.",
+   "check": "ok"
+  },
+  {
+   "headline": "Lenin and Stalin meet for the first time, in Finland",
+   "year": 1905,
+   "event": "The Tampere conference, where Vladimir Lenin and Joseph Stalin meet for the first time, is held in Tampere, Finland.",
+   "article": "Tampere conference of 1905",
+   "url": "https://en.wikipedia.org/wiki/Tampere_conference_of_1905",
+   "difficulty": "medium",
+   "note": "The two names are the news, so they stay. The guesser has to work out when they were still unknowns.",
+   "check": "ok"
+  },
+  {
+   "headline": "Britain lets women become lawyers and sit on juries",
+   "year": 1919,
+   "event": "Sex Disqualification (Removal) Act 1919 becomes law in the United Kingdom, allowing women to serve as lawyers, civil servants, and in other professions, as well as to serve on juries.",
+   "article": "Sex Disqualification (Removal) Act 1919",
+   "url": "https://en.wikipedia.org/wiki/Sex_Disqualification_(Removal)_Act_1919",
+   "difficulty": "medium",
+   "note": "The act's name is replaced with what it did, keeping both points from the source.",
+   "check": "ok"
+  },
+  {
+   "headline": "Surgeons perform first successful kidney transplant",
+   "year": 1954,
+   "event": "First successful kidney transplant is performed by J. Hartwell Harrison and Joseph Murray.",
+   "article": "Kidney transplantation",
+   "url": "https://en.wikipedia.org/wiki/Kidney_transplantation",
+   "difficulty": "medium",
+   "note": "A medical first with no names. It sounds like it could be modern.",
+   "check": "ok"
+  },
+  {
+   "headline": "Manhattan tower tops out at 1,368 feet, tallest in the world",
+   "year": 1970,
+   "event": "The North Tower of the World Trade Center in Manhattan, New York, New York is topped out at 417 metres (1,368 ft), making it the tallest building in the world.",
+   "article": "1 World Trade Center (1970–2001)",
+   "url": "https://en.wikipedia.org/wiki/1_World_Trade_Center_(1970%E2%80%932001)",
+   "difficulty": "medium",
+   "note": "Keeps the striking number. 'Manhattan tower' could also mean the Empire State era.",
+   "check": "ok"
+  },
+  {
+   "headline": "Steelers win first-ever playoff game on a miracle catch in the final seconds",
+   "year": 1972,
+   "event": "The Immaculate Reception is caught by Franco Harris to win the Pittsburgh Steelers their first ever playoff victory, after defeating the Oakland Raiders.",
+   "article": "Immaculate Reception",
+   "url": "https://en.wikipedia.org/wiki/Immaculate_Reception",
+   "difficulty": "medium",
+   "note": "Hides the famous name 'Immaculate Reception'. The Steelers' 'first-ever' playoff win is the real clue.",
+   "check": "ok"
+  },
+  {
+   "headline": "16 plane crash survivors rescued from the Andes after 73 days",
+   "year": 1972,
+   "event": "The 16 survivors of the Andes flight disaster are rescued after 73 days, surviving by cannibalism.",
+   "article": "Uruguayan Air Force Flight 571",
+   "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+   "difficulty": "medium",
+   "note": "Keeps the numbers and leaves out the cannibalism to keep it light at breakfast. Still true.",
+   "check": "ok"
+  },
+  {
+   "headline": "Plane flies nonstop around the world without refueling",
+   "year": 1986,
+   "event": "Voyager, piloted by Dick Rutan and Jeana Yeager, lands at Edwards Air Force Base in California becoming the first aircraft to fly non-stop around the world without aerial or ground refueling.",
+   "article": "Rutan Voyager",
+   "url": "https://en.wikipedia.org/wiki/Rutan_Voyager",
+   "difficulty": "hard",
+   "note": "No pilots or aircraft name, so it could plausibly be anywhere from the jet age to now.",
+   "check": "ok"
+  }
+ ]
+}

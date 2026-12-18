@@ -114,6 +114,61 @@
    "difficulty": "hard",
    "note": "An old wildcard; it sounds like a modern legal ruling.",
    "check": "ok"
+  },
+  {
+   "headline": "House impeaches the president",
+   "year": 2019,
+   "event": "The United States House of Representatives impeaches Donald Trump for the first time.",
+   "article": "First impeachment of Donald Trump",
+   "url": "https://en.wikipedia.org/wiki/First_impeachment_of_Donald_Trump",
+   "difficulty": "medium",
+   "note": "No name, so it could be Johnson, Clinton or Trump, and Clinton's impeachment was also in December.",
+   "check": "ok",
+   "added": "2026-12-18"
+  },
+  {
+   "headline": "NASA launches a satellite carrying five instruments to watch the Earth",
+   "year": 1999,
+   "event": "NASA launches into orbit the Terra platform carrying five Earth Observation instruments, including ASTER, CERES, MISR, MODIS and MOPITT.",
+   "article": "Terra (satellite)",
+   "url": "https://en.wikipedia.org/wiki/Terra_(satellite)",
+   "difficulty": "medium",
+   "note": "NASA dates it after 1958, and Earth-watching instruments make it sound like the climate era, which leaves a few decades to argue over.",
+   "check": "ok",
+   "added": "2026-12-18"
+  },
+  {
+   "headline": "Astronomer discovers a new moon of Saturn",
+   "year": 1966,
+   "event": "Saturn's moon Epimetheus is discovered by astronomer Richard Walker.",
+   "article": "Epimetheus (moon)",
+   "url": "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
+   "difficulty": "hard",
+   "note": "The astronomer's name is dropped. Saturn moon discoveries run from the 1600s to now, so the family has to reason from telescope versus spacecraft.",
+   "check": "ok",
+   "added": "2026-12-18"
+  },
+  {
+   "headline": "Russia's new anthem, \"God Save the Tsar!\", is performed for the first time",
+   "year": 1833,
+   "event": "The national anthem of the Russian Empire, \"God Save the Tsar!\", is first performed.",
+   "article": "God Save the Tsar!",
+   "url": "https://en.wikipedia.org/wiki/God_Save_the_Tsar!",
+   "difficulty": "hard",
+   "note": "The title stays, like a famous quote. 'Tsar' puts it before 1917 but leaves open how far before.",
+   "check": "ok",
+   "added": "2026-12-18"
+  },
+  {
+   "headline": "Earthquake and tsunami off Taiwan kill at least 580",
+   "year": 1867,
+   "event": "A magnitude 7.0 earthquakes strikes off the coast of Taiwan, triggering a tsunami and killing at least 580 people.",
+   "article": "1867 Keelung earthquake",
+   "url": "https://en.wikipedia.org/wiki/1867_Keelung_earthquake",
+   "difficulty": "hard",
+   "note": "Keeps the death toll. Using 'Taiwan' rather than Formosa keeps the voice modern and hides the era.",
+   "check": "ok",
+   "added": "2026-12-18"
   }
  ]
 }

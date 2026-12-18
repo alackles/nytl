@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-18",
+ "run": "pm",
+ "built": "2026-12-18T13:02",
+ "model": "opus",
+ "stories": 44,
+ "headlines": [
+  {
+   "headline": "Cougar kittens spotted in Michigan and Minnesota",
+   "source": "Wisconsin Public Radio",
+   "story": "Cougar kittens spotted in Minnesota and Michigan: Will they start populating Wisconsin?",
+   "url": "https://www.wpr.org/news/cougar-kittens-minnesota-and-michigan-populating-wisconsin",
+   "published": "2026-12-18T11:00:00+00:00",
+   "updates": "",
+   "note": "Regional wildlife story with no date clues; cougars could have been breeding there at any point in history.",
+   "check": "ok"
+  },
+  {
+   "headline": "Philippine Senate votes to remove the vice president",
+   "source": "Wikipedia Current Events",
+   "story": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
+   "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "Uses her role instead of Sara Duterte's name, which would point straight to the year.",
+   "check": "ok"
+  },
+  {
+   "headline": "Last-minute deal saves Poundland and 10,500 jobs",
+   "source": "Wikipedia Current Events",
+   "story": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+   "published": "2026-12-17",
+   "updates": "",
+   "note": "Keeps the striking job number; the store name says little about the decade.",
+   "check": "ok"
+  },
+  {
+   "headline": "Hitsville U.S.A. reopens with a new gallery",
+   "source": "Michigan Public",
+   "story": "Hitsville U.S.A. reopens with a new gallery about the Detroit that shaped Motown",
+   "url": "https://www.michiganpublic.org/arts-life/2026-12-18/hitsville-u-s-a-reopens-with-a-new-gallery-about-the-detroit-that-shaped-motown",
+   "published": "2026-12-18T17:57:56+00:00",
+   "updates": "",
+   "note": "Keeps the Motown landmark's name; a reopening could belong to any decade.",
+   "check": "ok"
+  },
+  {
+   "headline": "Asiana Airlines merges into Korean Air",
+   "source": "Wikipedia Current Events",
+   "story": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+   "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/",
+   "published": "2026-12-17",
+   "updates": "South Korean airline flies its last flight before a merger",
+   "note": "Update: the merger is now done. Airline names work as well for an airline story from any era.",
+   "check": "ok"
+  }
+ ]
+}
