@@ -1,0 +1,129 @@
+{
+ "date": "12-20",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 45,
+ "dropped_as_repeats": 0,
+ "headlines": [
+  {
+   "headline": "King of England captured in Austria on his way home from crusade",
+   "year": 1192,
+   "event": "Richard I of England is captured and imprisoned by Leopold V of Austria on his way home to England after the Third Crusade.",
+   "article": "Richard I of England",
+   "url": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+   "difficulty": "hard",
+   "note": "Wildcard. The role replaces Richard's name, and 'crusade' only narrows it to about two centuries.",
+   "check": "ok"
+  },
+  {
+   "headline": "France hands Louisiana to the United States at a New Orleans ceremony",
+   "year": 1803,
+   "event": "The Louisiana Purchase is completed at a ceremony in New Orleans.",
+   "article": "Louisiana Purchase",
+   "url": "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+   "difficulty": "medium",
+   "note": "Describes the handover ceremony and leaves out the word 'Purchase', so the year isn't given away.",
+   "check": "ok"
+  },
+  {
+   "headline": "South Carolina secedes from the Union",
+   "year": 1860,
+   "event": "South Carolina becomes the first state to attempt to secede from the United States with the South Carolina Declaration of Secession.",
+   "article": "South Carolina Declaration of Secession",
+   "url": "https://en.wikipedia.org/wiki/South_Carolina_Declaration_of_Secession",
+   "difficulty": "easy",
+   "note": "A big staple, left plain.",
+   "check": "ok"
+  },
+  {
+   "headline": "Captain America makes his comic book debut",
+   "year": 1940,
+   "event": "Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.",
+   "article": "Captain America Comics",
+   "url": "https://en.wikipedia.org/wiki/Captain_America_Comics",
+   "difficulty": "medium",
+   "note": "The name stays because the character is the news. Guessers can work out the war years from it.",
+   "check": "ok"
+  },
+  {
+   "headline": "It's a Wonderful Life premieres to mixed reviews",
+   "year": 1946,
+   "event": "It's a Wonderful Life premieres at the Globe Theatre in New York to mixed reviews.",
+   "article": "It's a Wonderful Life",
+   "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life",
+   "difficulty": "medium",
+   "note": "The 'mixed reviews' twist on a now-beloved classic is the hook.",
+   "check": "ok"
+  },
+  {
+   "headline": "Nuclear reactor makes electricity for the first time, lighting four bulbs",
+   "year": 1951,
+   "event": "The EBR-1 in Arco, Idaho becomes the first nuclear power plant to generate electricity. The electricity powered four light bulbs.",
+   "article": "Experimental Breeder Reactor I",
+   "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+   "difficulty": "medium",
+   "note": "Kept the source's striking detail: four light bulbs.",
+   "check": "ok"
+  },
+  {
+   "headline": "Cardiff proclaimed the capital of Wales",
+   "year": 1955,
+   "event": "Cardiff is proclaimed the capital city of Wales, United Kingdom.",
+   "article": "Cardiff",
+   "url": "https://en.wikipedia.org/wiki/Cardiff",
+   "difficulty": "hard",
+   "note": "An oddity: most people assume Wales always had a capital. No linked article covers the event itself, so this lists Cardiff.",
+   "check": "ok"
+  },
+  {
+   "headline": "5,000 Okinawans riot against American military police",
+   "year": 1970,
+   "event": "Koza riot: After a series of hit-and-runs and other vehicular incidents involving American service personnel, roughly 5,000 Okinawans take to the streets, clashing with American law enforcement in protest against the U.S. occupation of Okinawa.",
+   "article": "Koza riot",
+   "url": "https://en.wikipedia.org/wiki/Koza_riot",
+   "difficulty": "hard",
+   "note": "Kept the crowd size. The US occupation narrows it, but only to a range of years.",
+   "check": "ok"
+  },
+  {
+   "headline": "Ferry collides with oil tanker in the Philippines; thousands feared dead",
+   "year": 1987,
+   "event": "In the worst peacetime sea disaster, the passenger ferry Doña Paz sinks after colliding with the oil tanker MT Vector in the Tablas Strait of the Philippines, killing an estimated 4,000 people (1,749 official).",
+   "article": "Doña Paz",
+   "url": "https://en.wikipedia.org/wiki/Do%C3%B1a_Paz",
+   "difficulty": "hard",
+   "note": "'Feared' covers both the official toll of 1,749 and the estimate of about 4,000.",
+   "check": "ok"
+  },
+  {
+   "headline": "Thieves steal £26.5 million from a Belfast bank",
+   "year": 2004,
+   "event": "A gang of thieves steal £26.5 million worth of currency from the Donegall Square West headquarters of Northern Bank in Belfast, Northern Ireland, United Kingdom, one of the largest bank robberies in British history.",
+   "article": "Northern Bank robbery",
+   "url": "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
+   "difficulty": "medium",
+   "note": "Kept the big number. 'Belfast' invites guesses about the Troubles years.",
+   "check": "ok"
+  },
+  {
+   "headline": "Space Force becomes the newest branch of the US military",
+   "year": 2019,
+   "event": "The United States Space Force becomes the first new branch of the United States Armed Forces since 1947.",
+   "article": "United States Space Force",
+   "url": "https://en.wikipedia.org/wiki/United_States_Space_Force",
+   "difficulty": "easy",
+   "note": "Left out 'first since 1947', which would point to the year.",
+   "check": "ok"
+  },
+  {
+   "headline": "The Queen passes Victoria to become Britain's oldest-ever monarch",
+   "year": 2007,
+   "event": "Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.",
+   "article": "Elizabeth II",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+   "difficulty": "medium",
+   "note": "'The Queen' replaces Elizabeth II's name. Guessers have to work out when she reached 81.",
+   "check": "ok"
+  }
+ ]
+}

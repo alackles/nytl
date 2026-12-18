@@ -1,0 +1,109 @@
+{
+ "date": "12-21",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 40,
+ "dropped_as_repeats": 1,
+ "headlines": [
+  {
+   "headline": "Jupiter and Saturn pass a tenth of a degree apart in the night sky",
+   "year": 2020,
+   "event": "A great conjunction of Jupiter and Saturn occurs, with the two planets separated in the sky by 0.1 degrees. This is the closest conjunction between the two planets since 1623.",
+   "article": "Great conjunction",
+   "url": "https://en.wikipedia.org/wiki/Great_conjunction",
+   "difficulty": "hard",
+   "note": "Left out 'closest since 1623' because it's a dating phrase. Sky-watchers might remember the winter it happened.",
+   "check": "ok"
+  },
+  {
+   "headline": "Maya calendar completes its 5,126-year cycle; doomsday fails to arrive",
+   "year": 2012,
+   "event": "2012 phenomenon: Festivities are held in parts of Mesoamerica to commemorate the conclusion of b'ak'tun 13, a roughly 5,126-year-long cycle in the Mesoamerican Long Count Calendar whose passing many New Age spiritualists had earlier held to portend a variety of cataclysmic or transformative events.",
+   "article": "2012 phenomenon",
+   "url": "https://en.wikipedia.org/wiki/2012_phenomenon",
+   "difficulty": "easy",
+   "note": "The famous doomsday that never came is easy to place once people spot it.",
+   "check": "ok"
+  },
+  {
+   "headline": "Bomb destroys jumbo jet over Scottish town, killing 270",
+   "year": 1988,
+   "event": "A bomb explodes on board Pan Am Flight 103 over Lockerbie, Dumfries and Galloway, Scotland, killing 270. This is to date the deadliest air disaster to occur on British soil.",
+   "article": "Pan Am Flight 103",
+   "url": "https://en.wikipedia.org/wiki/Pan_Am_Flight_103",
+   "difficulty": "medium",
+   "note": "Hid the names Lockerbie and Pan Am, which would give it away. Kept the number 270.",
+   "check": "ok"
+  },
+  {
+   "headline": "First crew launches toward the moon",
+   "year": 1968,
+   "event": "Apollo program: Apollo 8 is launched from the Kennedy Space Center, placing its crew on a lunar trajectory for the first visit to another celestial body by humans.",
+   "article": "Apollo 8",
+   "url": "https://en.wikipedia.org/wiki/Apollo_8",
+   "difficulty": "medium",
+   "note": "Players have to tell this apart from the moon landing a year later.",
+   "check": "ok"
+  },
+  {
+   "headline": "World's first human-to-human heart transplant patient dies after 18 days",
+   "year": 1967,
+   "event": "Louis Washkansky, the first man to undergo a human-to-human heart transplant, dies in Cape Town, South Africa, having lived for 18 days after the transplant.",
+   "article": "Louis Washkansky",
+   "url": "https://en.wikipedia.org/wiki/Louis_Washkansky",
+   "difficulty": "medium",
+   "note": "Used his role instead of his name. The news is the transplant, not the man.",
+   "check": "corrected from \"World's first heart transplant patient dies after 18 days\": Source says first human-to-human heart transplant; 'first heart transplant patient' drops that qualifier and changes the meaning."
+  },
+  {
+   "headline": "Magnitude 8.1 quake and tsunami kill over 1,300 in Japan",
+   "year": 1946,
+   "event": "An 8.1 Mw earthquake and subsequent tsunami in Nankaidō, Japan, kills over 1,300 people and destroys over 38,000 homes.",
+   "article": "1946 Nankai earthquake",
+   "url": "https://en.wikipedia.org/wiki/1946_Nankai_earthquake",
+   "difficulty": "hard",
+   "note": "Kept the numbers. Japan has had many such quakes, so it's hard to place.",
+   "check": "ok"
+  },
+  {
+   "headline": "Lancashire coal pit explosion kills 344 miners",
+   "year": 1910,
+   "event": "An underground explosion at the Hulton Bank Colliery No. 3 Pit in Over Hulton, Westhoughton, England, kills 344 miners.",
+   "article": "Pretoria Pit disaster",
+   "url": "https://en.wikipedia.org/wiki/Pretoria_Pit_disaster",
+   "difficulty": "hard",
+   "note": "A grim industrial-era disaster. Players can reason their way to a decade from coal-mining history.",
+   "check": "ok"
+  },
+  {
+   "headline": "Norwegian playwright's A Doll's House premieres in Copenhagen",
+   "year": 1879,
+   "event": "the fictional character of Nora Helmer is first portrayed by Betty Hennings at a showing of A Doll's House at the Royal Danish Theatre.",
+   "article": "A Doll's House",
+   "url": "https://en.wikipedia.org/wiki/A_Doll's_House",
+   "difficulty": "medium",
+   "note": "Kept the names, because you still have to know when Ibsen wrote it.",
+   "check": "corrected from \"Ibsen's A Doll's House premieres in Copenhagen\": Ibsen appears because of his role as the playwright, not as the news itself, so by the style guide's strict people rule his name should become his role."
+  },
+  {
+   "headline": "HMS Challenger sails from Portsmouth to explore the deep ocean",
+   "year": 1872,
+   "event": "Challenger expedition: HMS Challenger, commanded by Captain George Nares, sails from Portsmouth, England.",
+   "article": "HMS Challenger (1858)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Challenger_(1858)",
+   "difficulty": "hard",
+   "note": "Kept the ship's name. It also sounds like the Space Shuttle Challenger, which is a nice trap.",
+   "check": "ok"
+  },
+  {
+   "headline": "Rochdale workers open a shop owned by its own customers",
+   "year": 1844,
+   "event": "The Rochdale Society of Equitable Pioneers commences business at its cooperative in Rochdale, England, starting the Cooperative movement.",
+   "article": "Rochdale Society of Equitable Pioneers",
+   "url": "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers",
+   "difficulty": "hard",
+   "note": "Describes what a co-op is instead of saying 'co-op', so the oddity shows.",
+   "check": "ok"
+  }
+ ]
+}

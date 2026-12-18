@@ -1,0 +1,119 @@
+{
+ "date": "12-22",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 63,
+ "dropped_as_repeats": 0,
+ "headlines": [
+  {
+   "headline": "Earthquake near the Persian city of Damghan kills an estimated 200,000",
+   "year": 856,
+   "event": "Damghan earthquake: An earthquake near the Persian city of Damghan kills an estimated 200,000 people, the sixth deadliest earthquake in recorded history.",
+   "article": "856 Damghan earthquake",
+   "url": "https://en.wikipedia.org/wiki/856_Damghan_earthquake",
+   "difficulty": "hard",
+   "note": "Old wildcard; the huge death toll is the hook and gives no hint of the year.",
+   "check": "ok"
+  },
+  {
+   "headline": "Beethoven premieres his Fifth and Sixth Symphonies on the same night in Vienna",
+   "year": 1808,
+   "event": "Ludwig van Beethoven conducts and performs in concert at the Theater an der Wien, Vienna, with the premiere of his Fifth Symphony, Sixth Symphony, Fourth Piano Concerto and Choral Fantasy.",
+   "article": "Beethoven concert of 22 December 1808",
+   "url": "https://en.wikipedia.org/wiki/Beethoven_concert_of_22_December_1808",
+   "difficulty": "medium",
+   "note": "The name stays because Beethoven is the story; guessers have to place the symphonies within his career.",
+   "check": "ok"
+  },
+  {
+   "headline": "The Library of Congress burns",
+   "year": 1825,
+   "event": "The Library of Congress in Washington, D.C., burns.",
+   "article": "Library of Congress",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Congress",
+   "difficulty": "hard",
+   "note": "It also burned in 1814 and 1851, so a correct guess is a coin toss among three fires.",
+   "check": "ok"
+  },
+  {
+   "headline": "Astronomer discovers an asteroid using photography",
+   "year": 1891,
+   "event": "Asteroid 323 Brucia becomes the first asteroid discovered using photography.",
+   "article": "323 Brucia",
+   "url": "https://en.wikipedia.org/wiki/323_Brucia",
+   "difficulty": "hard",
+   "note": "A science first; guessers reason from when photography was good enough for this. 'Astronomer' is a plain subject, since the source doesn't name the discoverer.",
+   "check": "ok"
+  },
+  {
+   "headline": "The Lincoln Tunnel opens to traffic",
+   "year": 1937,
+   "event": "The Lincoln Tunnel opens to traffic in New York City.",
+   "article": "Lincoln Tunnel",
+   "url": "https://en.wikipedia.org/wiki/Lincoln_Tunnel",
+   "difficulty": "medium",
+   "note": "Named the way the St. Lawrence Seaway was; Lincoln's name tempts guesses into the 1800s.",
+   "check": "ok"
+  },
+  {
+   "headline": "Mach 3 spy plane makes its first test flight",
+   "year": 1964,
+   "event": "The first test flight of the SR-71 (Blackbird) takes place at Air Force Plant 42 in Palmdale, California, United States.",
+   "article": "Lockheed SR-71 Blackbird",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+   "difficulty": "medium",
+   "note": "The Blackbird name is hidden; 'outrun missiles' still points to the Cold War.",
+   "check": "corrected from \"Spy plane built to outrun missiles makes its first test flight\": The source doesn't support \"built to outrun missiles\". It only says the plane is a Mach 3+ reconnaissance aircraft."
+  },
+  {
+   "headline": "Romania's dictator and his wife flee the capital by helicopter as crowds cheer",
+   "year": 1989,
+   "event": "Romanian Revolution: Communist President of Romania Nicolae Ceaușescu is overthrown by Ion Iliescu after days of bloody confrontations. The deposed dictator and his wife Elena flee Bucharest in a helicopter as protesters erupt in cheers.",
+   "article": "Romanian revolution",
+   "url": "https://en.wikipedia.org/wiki/Romanian_revolution",
+   "difficulty": "easy",
+   "note": "Ceaușescu is replaced by his role; the helicopter escape is the familiar image.",
+   "check": "ok"
+  },
+  {
+   "headline": "Subway passenger shoots four would-be muggers on a Manhattan express train",
+   "year": 1984,
+   "event": "\"Subway vigilante\" Bernhard Goetz shoots four would-be muggers on a 2 express train in Manhattan section of New York, United States.",
+   "article": "1984 New York City Subway shooting",
+   "url": "https://en.wikipedia.org/wiki/1984_New_York_City_Subway_shooting",
+   "difficulty": "medium",
+   "note": "Goetz is described by the tabloids' own label, 'subway vigilante'.",
+   "check": "corrected from \"Subway vigilante shoots four would-be muggers on a Manhattan express train\": \"Subway vigilante\" is Bernhard Goetz's nickname and works as a lookup key for the year. The press gave him that name after the shooting. His role at the time was a subway passenger."
+  },
+  {
+   "headline": "Passenger tries to ignite explosives hidden in his shoes aboard a transatlantic flight",
+   "year": 2001,
+   "event": "Richard Reid attempts to destroy a passenger airliner by igniting explosives hidden in his shoes aboard American Airlines Flight 63.",
+   "article": "American Airlines Flight 63 (2001)",
+   "url": "https://en.wikipedia.org/wiki/American_Airlines_Flight_63_(2001)",
+   "difficulty": "easy",
+   "note": "Modern staple; shoe checks at airport security give it away to those who remember.",
+   "check": "ok"
+  },
+  {
+   "headline": "Coal ash dike bursts in Tennessee, releasing a billion gallons of sludge",
+   "year": 2008,
+   "event": "An ash dike ruptures at a solid waste containment area for a Tennessee Valley Authority coal-fired power plant in Roane County, Tennessee, releasing 4.2 million m3 (1.1 billion US gal) of coal fly ash slurry in the largest industrial spill in U.S. history.",
+   "article": "Kingston Fossil Plant coal fly ash slurry spill",
+   "url": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
+   "difficulty": "hard",
+   "note": "Kept the striking number (1.1 billion gallons); 'coal ash' fits most of the last century.",
+   "check": "ok"
+  },
+  {
+   "headline": "Tsunami from an erupting Sunda Strait volcano kills at least 430 in Indonesia",
+   "year": 2018,
+   "event": "A tsunami caused by an eruption of Anak Krakatau in Indonesia kills at least 430 people and injures almost a thousand more.",
+   "article": "2018 Sunda Strait tsunami",
+   "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+   "difficulty": "medium",
+   "note": "Leaves out 'Anak Krakatau' so the name doesn't give it away; Krakatoa fans may guess 1883.",
+   "check": "ok"
+  }
+ ]
+}

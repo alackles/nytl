@@ -1,0 +1,119 @@
+{
+ "date": "12-19",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 51,
+ "dropped_as_repeats": 0,
+ "headlines": [
+  {
+   "headline": "Revolution's best-known pamphleteer publishes a new pamphlet",
+   "year": 1776,
+   "event": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\".",
+   "article": "The American Crisis",
+   "url": "https://en.wikipedia.org/wiki/The_American_Crisis",
+   "difficulty": "medium",
+   "note": "Old wildcard. The famous line is the clue for anyone who knows it.",
+   "check": "corrected from \"Paine publishes a new pamphlet: \"These are the times that try men's souls\"\": The quote \"These are the times that try men's souls\" gives the year away (December 1776). Paine is in the story because of his role as the pamphlet's author, so his name should become a role."
+  },
+  {
+   "headline": "239 coal miners killed in Pennsylvania mine explosion",
+   "year": 1907,
+   "event": "Two hundred thirty-nine coal miners die in the Darr Mine Disaster in Jacobs Creek, Pennsylvania.",
+   "article": "Darr Mine disaster",
+   "url": "https://en.wikipedia.org/wiki/Darr_Mine_disaster",
+   "difficulty": "hard",
+   "note": "Keeps the striking death toll. Mine disasters span a century, so you have to argue toward a decade.",
+   "check": "ok"
+  },
+  {
+   "headline": "The last Rolls-Royce Silver Ghost is sold in London",
+   "year": 1924,
+   "event": "The last Rolls-Royce Silver Ghost is sold in London, England.",
+   "article": "Rolls-Royce Silver Ghost",
+   "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Silver_Ghost",
+   "difficulty": "hard",
+   "note": "Keeps the name because you'd still need to know when the model ended.",
+   "check": "ok"
+  },
+  {
+   "headline": "BBC begins broadcasting to the Empire",
+   "year": 1932,
+   "event": "BBC World Service begins broadcasting as the BBC Empire Service.",
+   "article": "BBC World Service",
+   "url": "https://en.wikipedia.org/wiki/BBC_World_Service",
+   "difficulty": "medium",
+   "note": "\"Empire\" puts it between the wars without giving away the year.",
+   "check": "ok"
+  },
+  {
+   "headline": "Doctor arrested over the suspicious deaths of more than 160 patients",
+   "year": 1956,
+   "event": "Irish-born physician John Bodkin Adams is arrested in connection with the suspicious deaths of more than 160 patients. Eventually he is convicted only of minor charges.",
+   "article": "John Bodkin Adams",
+   "url": "https://en.wikipedia.org/wiki/John_Bodkin_Adams",
+   "difficulty": "hard",
+   "note": "An obscure name, so his role replaces it. Keeps the striking number.",
+   "check": "ok"
+  },
+  {
+   "headline": "Australia's missing prime minister is officially presumed dead",
+   "year": 1967,
+   "event": "Harold Holt, the Prime Minister of Australia, is officially presumed dead.",
+   "article": "Harold Holt",
+   "url": "https://en.wikipedia.org/wiki/Harold_Holt",
+   "difficulty": "medium",
+   "note": "Strange human story. Uses his role, and \"missing\" hints at the vanishing in the surf.",
+   "check": "ok"
+  },
+  {
+   "headline": "Moon crew splashes down safely in the Pacific",
+   "year": 1972,
+   "event": "Apollo program: The last crewed lunar flight, Apollo 17, carrying Eugene Cernan, Ronald Evans, and Harrison Schmitt, returns to Earth.",
+   "article": "Apollo 17",
+   "url": "https://en.wikipedia.org/wiki/Apollo_17",
+   "difficulty": "medium",
+   "note": "Leaves out \"last\" so it could be any Apollo landing mission from 1969 to 1972.",
+   "check": "ok"
+  },
+  {
+   "headline": "Original World Cup trophy stolen in Rio de Janeiro",
+   "year": 1983,
+   "event": "The original FIFA World Cup trophy, the Jules Rimet Trophy, is stolen from the headquarters of the Brazilian Football Confederation in Rio de Janeiro, Brazil.",
+   "article": "FIFA World Cup Trophy",
+   "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy",
+   "difficulty": "medium",
+   "note": "Pop culture oddity. Says \"original\" instead of naming the Jules Rimet Trophy.",
+   "check": "ok"
+  },
+  {
+   "headline": "Soviet airliner's own copilot hijacks it to China",
+   "year": 1985,
+   "event": "Aeroflot Flight 101/435 is hijacked to China by its first officer.",
+   "article": "Aeroflot Flight 101/435",
+   "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435",
+   "difficulty": "hard",
+   "note": "\"Soviet\" deliberately narrows it to before 1991. Strange story.",
+   "check": "ok"
+  },
+  {
+   "headline": "House impeaches the president for lying under oath",
+   "year": 1998,
+   "event": "President Bill Clinton is impeached by the United States House of Representatives, becoming the second president of the United States to be impeached.",
+   "article": "Impeachment of Bill Clinton",
+   "url": "https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton",
+   "difficulty": "easy",
+   "note": "A staple. Not naming him leaves a trap: Trump was impeached on Dec 18, 2019.",
+   "check": "ok"
+  },
+  {
+   "headline": "Europe launches a spacecraft to map a billion stars",
+   "year": 2013,
+   "event": "Spacecraft Gaia is launched by the European Space Agency.",
+   "article": "Gaia (spacecraft)",
+   "url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+   "difficulty": "hard",
+   "note": "Recent science milestone. The number makes the story.",
+   "check": "ok"
+  }
+ ]
+}

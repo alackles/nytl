@@ -1,0 +1,119 @@
+{
+ "date": "12-18",
+ "built": "2026-12-17",
+ "model": "opus",
+ "events": 42,
+ "dropped_as_repeats": 1,
+ "headlines": [
+  {
+   "headline": "Electric car sets land speed record of 39 mph",
+   "year": 1898,
+   "event": "Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car.",
+   "article": "List of land speed records",
+   "url": "https://en.wikipedia.org/wiki/List_of_land_speed_records",
+   "difficulty": "medium",
+   "note": "'Electric car' sounds modern, but the slow 39 mph gives the era away.",
+   "check": "ok"
+  },
+  {
+   "headline": "The Nutcracker premieres in Saint Petersburg",
+   "year": 1892,
+   "event": "The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia.",
+   "article": "The Nutcracker",
+   "url": "https://en.wikipedia.org/wiki/The_Nutcracker",
+   "difficulty": "medium",
+   "note": "Keeps the name; you have to know Tchaikovsky's dates. 'Saint Petersburg' works before and after the Soviet era.",
+   "check": "ok"
+  },
+  {
+   "headline": "Slavery is abolished throughout the United States",
+   "year": 1865,
+   "event": "US Secretary of State William Seward proclaims the adoption of the Thirteenth Amendment, prohibiting slavery throughout the United States.",
+   "article": "Thirteenth Amendment to the United States Constitution",
+   "url": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution",
+   "difficulty": "easy",
+   "note": "A well-known event; the amendment number is left out so the guess isn't a lookup.",
+   "check": "ok"
+  },
+  {
+   "headline": "Congress passes a constitutional amendment banning alcohol",
+   "year": 1917,
+   "event": "The resolution containing the language of the Eighteenth Amendment to enact Prohibition is passed by the United States Congress.",
+   "article": "Eighteenth Amendment to the United States Constitution",
+   "url": "https://en.wikipedia.org/wiki/Eighteenth_Amendment_to_the_United_States_Constitution",
+   "difficulty": "easy",
+   "note": "Leaves out the word 'Prohibition'; you can work out the year from when it took effect.",
+   "check": "ok"
+  },
+  {
+   "headline": "Bears beat the Portsmouth Spartans in the NFL's first playoff game",
+   "year": 1932,
+   "event": "The Chicago Bears defeat the Portsmouth Spartans in the first NFL playoff game to win the NFL Championship.",
+   "article": "1932 NFL Playoff Game",
+   "url": "https://en.wikipedia.org/wiki/1932_NFL_Playoff_Game",
+   "difficulty": "medium",
+   "note": "The long-gone Spartans team name is the clue for football fans.",
+   "check": "ok"
+  },
+  {
+   "headline": "F5 tornado wipes out the entire community of Sunfield, Illinois",
+   "year": 1957,
+   "event": "A violent F5 tornado wipes out the entire community of Sunfield, Illinois.",
+   "article": "Tornado outbreak sequence of December 18–20, 1957",
+   "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_sequence_of_December_18%E2%80%9320%2C_1957",
+   "difficulty": "hard",
+   "note": "A disaster with almost nothing to date it, though 'F5' hints at a time after the Fujita scale.",
+   "check": "ok"
+  },
+  {
+   "headline": "World's first communications satellite launched",
+   "year": 1958,
+   "event": "Project SCORE, the world's first communications satellite, is launched.",
+   "article": "SCORE (satellite)",
+   "url": "https://en.wikipedia.org/wiki/SCORE_(satellite)",
+   "difficulty": "medium",
+   "note": "A space-race first; the satellite's name is dropped.",
+   "check": "ok"
+  },
+  {
+   "headline": "New bomber, the largest supersonic aircraft ever built, makes its first flight",
+   "year": 1981,
+   "event": "First flight of the Russian heavy strategic bomber Tu-160, the world's largest combat aircraft, largest supersonic aircraft and largest variable-sweep wing aircraft built.",
+   "article": "Tupolev Tu-160",
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+   "difficulty": "hard",
+   "note": "Leaves out 'Soviet' and 'Tupolev' so it could be any decade of the jet age.",
+   "check": "ok"
+  },
+  {
+   "headline": "Britain's last deep coal mine closes",
+   "year": 2015,
+   "event": "Kellingley Colliery, the last deep coal mine in Great Britain, closes.",
+   "article": "Kellingley Colliery",
+   "url": "https://en.wikipedia.org/wiki/Kellingley_Colliery",
+   "difficulty": "medium",
+   "note": "Says 'deep' so it stays true; you can argue from Thatcher-era closures to a decade.",
+   "check": "ok"
+  },
+  {
+   "headline": "Argentina beats France on penalties to win the World Cup",
+   "year": 2022,
+   "event": "Argentina win the FIFA World Cup final, defeating title holders France 4–2 on penalties following a 3–3 draw after extra time.",
+   "article": "2022 FIFA World Cup final",
+   "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+   "difficulty": "easy",
+   "note": "Argentina has three titles; only one came from beating France on penalties.",
+   "check": "ok"
+  },
+  {
+   "headline": "Conference finds no law barring Jews from England",
+   "year": 1655,
+   "event": "The Whitehall Conference ends with the determination that there was no law preventing Jews from re-entering England after the Edict of Expulsion of 1290.",
+   "article": "Whitehall Conference",
+   "url": "https://en.wikipedia.org/wiki/Whitehall_Conference",
+   "difficulty": "hard",
+   "note": "An old wildcard; it sounds like a modern legal ruling.",
+   "check": "ok"
+  }
+ ]
+}
