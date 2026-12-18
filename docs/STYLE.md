@@ -17,6 +17,8 @@ Keep a name when you'd still need to know when it happened: "Luther burns the pa
 
 Replace a name with a description when the name works as a lookup key for the year (Pelé → "world's best soccer player", Kasparov and Deep Blue → "human defeats AI", Edward VIII → "king of England", Hollerith's tabulator → "automated counting technology"), or when an obscure person's name adds nothing (Eugene Ely → "man").
 
+**Famous people lean toward their role.** A famous person's name pins the year to their lifetime, so prefer what they were at the time of the event: H. H. Holmes → "serial killer", Babe Ruth → "star player", Sir Walter Raleigh → "former governor of Jersey" (round 2). Places, organizations, works and things keep their names more often (the Red Wings, the Suez Canal, Java, Kwanzaa). Some people's names passed in Acacia's grading (Luther, Bonnie and Clyde, the Curies), so this is a lean, not a ban.
+
 Place and era words ("Constantinople", "Soviet", "Confederate") narrow the window. That's sometimes fine, as with "Riots in Constantinople end", but use them knowingly.
 
 ## Numbers

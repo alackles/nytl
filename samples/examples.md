@@ -36,3 +36,17 @@
 | 10j | 2004 | SGR 1806-20 flare | A magnetar flare from across the galaxy reaches Earth | as is |
 
 Skipped: everything else in `candidates.md`.
+
+# Round 2: grading trial 1 (2026-12-17)
+
+*Acacia on `samples/trial-1.md`: "This is REALLY good. The quality is high enough for this pass I don't feel the need to go through and make micro adjustments on each." Her only corrections were three names that should still be hidden. Her words: "H H Holmes should read serial killer, babe Ruth should read star player, sir walter Raleigh should read member of parliament (or whatever his role was at the time of treason)." The headlines below apply them; for Raleigh, Claude picked the role.*
+
+| Trial # | Year | Event | Writer's headline | Corrected |
+| --- | --- | --- | --- | --- |
+| 16 | 1894 | H. H. Holmes arrested in Boston | H. H. Holmes is arrested in Boston | Serial killer is arrested in Boston |
+| 23 | 1919 | Red Sox sell Babe Ruth to the Yankees | Red Sox sell Babe Ruth to the Yankees | Red Sox sell star player to the Yankees |
+| 21 | 1603 | Sir Walter Raleigh tried for treason | Sir Walter Raleigh goes on trial for treason | Former governor of Jersey goes on trial for treason |
+
+Raleigh was Governor of Jersey from 1600 until James I took his offices in 1603. He'd sat in Parliament too, but the governorship is the role he held closest to the trial, and the Jersey/New Jersey double reading is a nice trap. Acacia can overrule it.
+
+Everything else in trial 1 stands as written, but only these three are added as examples, so the examples stay in the household's own voice.

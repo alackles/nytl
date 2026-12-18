@@ -6,7 +6,7 @@
 
 - Concept, decisions and voice are settled for now: `docs/DECISIONS.md`, `docs/STYLE.md`, `samples/examples.md` (Acacia's 30 round-1 headlines, word for word).
 - `scripts/trial.py` is a blind trial: it fetches Wikipedia's "on this day" for given dates (cached in `data/`), the writer (`claude -p`, opus, no tools) picks about 10 events per date and writes headlines, a second call checks each against its source, and it prints a sheet with the headlines first and the answer key below.
-- **Trial 1** (`samples/trial-1.md`, dates 05-23, 11-17, 12-26): 32 headlines, about 2 minutes. Waiting on Acacia and Katie to play it and grade it.
+- **Trial 1** (`samples/trial-1.md`, dates 05-23, 11-17, 12-26): 32 headlines, about 2 minutes. **Graded:** Acacia called it "REALLY good" with no need for micro adjustments; three famous names should have been roles (round 2 in `samples/examples.md`, rule in STYLE.md).
 
 ## Known issues from trial 1 (Claude's own read, before grading)
 
@@ -16,8 +16,8 @@
 
 ## Next
 
-1. Acacia and Katie grade trial 1. Their rewrites go into `samples/examples.md` (or an `examples-2.md`) word for word.
-2. Then: a ticker mockup on the hub mockups page (paper tape across the clay wall, all caps; no answer on the TV).
+1. ~~Grade trial 1~~ done.
+2. **Next:** a ticker mockup on the hub mockups page (paper tape across the clay wall, all caps; no answer on the TV).
 3. Later: the pipeline (366 dates built once, an output file Windowsill reads, pushed over ADB like town's data), then today's news mixed in.
 
 ## Open questions
