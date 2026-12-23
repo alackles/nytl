@@ -1,6 +1,6 @@
 # nytl: New York Timeless
 
-Repo `alackles/nytl`, **public since 2026-12-23**: keep personal details out of files and commit messages (first names are fine). "New York Timeless" is the household's name for this kind of game. Each day the screensaver shows a paper ticker tape of headlines from that date in history, written as if they were this morning's news. The game is guessing the year. Eventually real news from today gets mixed in, so "is this one from today?" is part of the guess.
+Repo `alackles/nytl`, **public since 2026-12-23**: keep personal details out of files and commit messages (Acacia's and Katie's first names are fine; nothing about the kid). "New York Timeless" is the household's name for this kind of game. Each day the screensaver shows a paper ticker tape of headlines from that date in history, written as if they were this morning's news. The game is guessing the year. Eventually real news from today gets mixed in, so "is this one from today?" is part of the guess.
 
 This repo is the **backend**: it gathers events, has a model write the headlines, and produces data. The ticker itself will be drawn in Windowsill (`~/apps/tv/home-screen/`), which shows it on the TV.
 
